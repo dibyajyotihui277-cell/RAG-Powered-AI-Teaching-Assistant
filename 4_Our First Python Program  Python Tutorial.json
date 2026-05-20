@@ -1,0 +1,1610 @@
+[
+    {
+        "audio Number": "4",
+        "audio Name": "Our First Python Program  Python Tutorial",
+        "id": 0,
+        "start": 0.0,
+        "end": 3.2800000000000002,
+        "text": " Guys, we welcome you guys in 100 days of code"
+    },
+    {
+        "audio Number": "4",
+        "audio Name": "Our First Python Program  Python Tutorial",
+        "id": 1,
+        "start": 3.2800000000000002,
+        "end": 6.72,
+        "text": " In today's video, we will take our Python program"
+    },
+    {
+        "audio Number": "4",
+        "audio Name": "Our First Python Program  Python Tutorial",
+        "id": 2,
+        "start": 6.72,
+        "end": 9.44,
+        "text": " We will take our first Python program"
+    },
+    {
+        "audio Number": "4",
+        "audio Name": "Our First Python Program  Python Tutorial",
+        "id": 3,
+        "start": 9.44,
+        "end": 11.6,
+        "text": " Because this is a Python program"
+    },
+    {
+        "audio Number": "4",
+        "audio Name": "Our First Python Program  Python Tutorial",
+        "id": 4,
+        "start": 11.6,
+        "end": 13.76,
+        "text": " In which we will take a line of understanding"
+    },
+    {
+        "audio Number": "4",
+        "audio Name": "Our First Python Program  Python Tutorial",
+        "id": 5,
+        "start": 13.76,
+        "end": 17.16,
+        "text": " We will understand what is happening in our Python program"
+    },
+    {
+        "audio Number": "4",
+        "audio Name": "Our First Python Program  Python Tutorial",
+        "id": 6,
+        "start": 17.16,
+        "end": 19.68,
+        "text": " And we will write it from scratch"
+    },
+    {
+        "audio Number": "4",
+        "audio Name": "Our First Python Program  Python Tutorial",
+        "id": 7,
+        "start": 19.68,
+        "end": 23.8,
+        "text": " In our videos, we will write very bad Python programs from scratch"
+    },
+    {
+        "audio Number": "4",
+        "audio Name": "Our First Python Program  Python Tutorial",
+        "id": 8,
+        "start": 23.8,
+        "end": 25.6,
+        "text": " But this is going to be our first program"
+    },
+    {
+        "audio Number": "4",
+        "audio Name": "Our First Python Program  Python Tutorial",
+        "id": 9,
+        "start": 25.6,
+        "end": 28.2,
+        "text": " Let's go to the computer screen and let's get started"
+    },
+    {
+        "audio Number": "4",
+        "audio Name": "Our First Python Program  Python Tutorial",
+        "id": 10,
+        "start": 30.0,
+        "end": 40.72,
+        "text": " So, I have already written in the day 4"
+    },
+    {
+        "audio Number": "4",
+        "audio Name": "Our First Python Program  Python Tutorial",
+        "id": 11,
+        "start": 40.72,
+        "end": 42.72,
+        "text": " And today we will write our first program"
+    },
+    {
+        "audio Number": "4",
+        "audio Name": "Our First Python Program  Python Tutorial",
+        "id": 12,
+        "start": 42.72,
+        "end": 44.72,
+        "text": " Now, we have written our first program"
+    },
+    {
+        "audio Number": "4",
+        "audio Name": "Our First Python Program  Python Tutorial",
+        "id": 13,
+        "start": 44.72,
+        "end": 46.72,
+        "text": " We have written it"
+    },
+    {
+        "audio Number": "4",
+        "audio Name": "Our First Python Program  Python Tutorial",
+        "id": 14,
+        "start": 46.72,
+        "end": 48.72,
+        "text": " We have not written many programs"
+    },
+    {
+        "audio Number": "4",
+        "audio Name": "Our First Python Program  Python Tutorial",
+        "id": 15,
+        "start": 48.72,
+        "end": 50.24,
+        "text": " But this program is going to be"
+    },
+    {
+        "audio Number": "4",
+        "audio Name": "Our First Python Program  Python Tutorial",
+        "id": 16,
+        "start": 50.24,
+        "end": 52.24,
+        "text": " Which is character by character, word by word"
+    },
+    {
+        "audio Number": "4",
+        "audio Name": "Our First Python Program  Python Tutorial",
+        "id": 17,
+        "start": 52.24,
+        "end": 54.24,
+        "text": " I am going to write from scratch"
+    },
+    {
+        "audio Number": "4",
+        "audio Name": "Our First Python Program  Python Tutorial",
+        "id": 18,
+        "start": 54.24,
+        "end": 55.24,
+        "text": " So, this is going to be our first problem"
+    },
+    {
+        "audio Number": "4",
+        "audio Name": "Our First Python Program  Python Tutorial",
+        "id": 19,
+        "start": 55.24,
+        "end": 57.24,
+        "text": " So, what do you guys do first?"
+    },
+    {
+        "audio Number": "4",
+        "audio Name": "Our First Python Program  Python Tutorial",
+        "id": 20,
+        "start": 57.24,
+        "end": 57.96,
+        "text": " So, print"
+    },
+    {
+        "audio Number": "4",
+        "audio Name": "Our First Python Program  Python Tutorial",
+        "id": 21,
+        "start": 57.96,
+        "end": 59.96,
+        "text": " Now, what is in the Python program?"
+    },
+    {
+        "audio Number": "4",
+        "audio Name": "Our First Python Program  Python Tutorial",
+        "id": 22,
+        "start": 59.96,
+        "end": 61.160000000000004,
+        "text": " Let me tell you"
+    },
+    {
+        "audio Number": "4",
+        "audio Name": "Our First Python Program  Python Tutorial",
+        "id": 23,
+        "start": 61.160000000000004,
+        "end": 62.68,
+        "text": " Print is a function"
+    },
+    {
+        "audio Number": "4",
+        "audio Name": "Our First Python Program  Python Tutorial",
+        "id": 24,
+        "start": 62.68,
+        "end": 63.72,
+        "text": " What is the function?"
+    },
+    {
+        "audio Number": "4",
+        "audio Name": "Our First Python Program  Python Tutorial",
+        "id": 25,
+        "start": 63.72,
+        "end": 66.76,
+        "text": " Basically, you use some task to perform"
+    },
+    {
+        "audio Number": "4",
+        "audio Name": "Our First Python Program  Python Tutorial",
+        "id": 26,
+        "start": 66.76,
+        "end": 69.88,
+        "text": " Print is a function to invoke any function"
+    },
+    {
+        "audio Number": "4",
+        "audio Name": "Our First Python Program  Python Tutorial",
+        "id": 27,
+        "start": 69.88,
+        "end": 73.8,
+        "text": " We use some of these as our parentheses"
+    },
+    {
+        "audio Number": "4",
+        "audio Name": "Our First Python Program  Python Tutorial",
+        "id": 28,
+        "start": 73.8,
+        "end": 78.04,
+        "text": " As you can see, I have written a PRA in the end"
+    },
+    {
+        "audio Number": "4",
+        "audio Name": "Our First Python Program  Python Tutorial",
+        "id": 29,
+        "start": 78.04,
+        "end": 80.12,
+        "text": " After writing a parentheses"
+    },
+    {
+        "audio Number": "4",
+        "audio Name": "Our First Python Program  Python Tutorial",
+        "id": 30,
+        "start": 80.12,
+        "end": 82.44,
+        "text": " And after that, I can close it like this"
+    },
+    {
+        "audio Number": "4",
+        "audio Name": "Our First Python Program  Python Tutorial",
+        "id": 31,
+        "start": 82.44,
+        "end": 84.04,
+        "text": " And I will write whatever I write in it"
+    },
+    {
+        "audio Number": "4",
+        "audio Name": "Our First Python Program  Python Tutorial",
+        "id": 32,
+        "start": 84.04,
+        "end": 85.32000000000001,
+        "text": " I will get print in it"
+    },
+    {
+        "audio Number": "4",
+        "audio Name": "Our First Python Program  Python Tutorial",
+        "id": 33,
+        "start": 85.32000000000001,
+        "end": 86.92,
+        "text": " I know I write 7"
+    },
+    {
+        "audio Number": "4",
+        "audio Name": "Our First Python Program  Python Tutorial",
+        "id": 34,
+        "start": 87.0,
+        "end": 88.68,
+        "text": " So, I will get 7 print"
+    },
+    {
+        "audio Number": "4",
+        "audio Name": "Our First Python Program  Python Tutorial",
+        "id": 35,
+        "start": 88.68,
+        "end": 90.36,
+        "text": " But, what will we do?"
+    },
+    {
+        "audio Number": "4",
+        "audio Name": "Our First Python Program  Python Tutorial",
+        "id": 36,
+        "start": 90.36,
+        "end": 91.72,
+        "text": " We will write a Hello Word"
+    },
+    {
+        "audio Number": "4",
+        "audio Name": "Our First Python Program  Python Tutorial",
+        "id": 37,
+        "start": 91.72,
+        "end": 94.84,
+        "text": " And you will have heard the Python programming"
+    },
+    {
+        "audio Number": "4",
+        "audio Name": "Our First Python Program  Python Tutorial",
+        "id": 38,
+        "start": 94.84,
+        "end": 98.44,
+        "text": " In any programming language, when someone writes a code"
+    },
+    {
+        "audio Number": "4",
+        "audio Name": "Our First Python Program  Python Tutorial",
+        "id": 39,
+        "start": 98.44,
+        "end": 100.68,
+        "text": " So, the first program is written"
+    },
+    {
+        "audio Number": "4",
+        "audio Name": "Our First Python Program  Python Tutorial",
+        "id": 40,
+        "start": 100.68,
+        "end": 101.96000000000001,
+        "text": " It is written as Hello Word"
+    },
+    {
+        "audio Number": "4",
+        "audio Name": "Our First Python Program  Python Tutorial",
+        "id": 41,
+        "start": 101.96000000000001,
+        "end": 103.08,
+        "text": " You can see here"
+    },
+    {
+        "audio Number": "4",
+        "audio Name": "Our First Python Program  Python Tutorial",
+        "id": 42,
+        "start": 103.08,
+        "end": 104.16,
+        "text": " As I have written print in the print"
+    },
+    {
+        "audio Number": "4",
+        "audio Name": "Our First Python Program  Python Tutorial",
+        "id": 43,
+        "start": 104.16,
+        "end": 106.16,
+        "text": " I have written a line of red here"
+    },
+    {
+        "audio Number": "4",
+        "audio Name": "Our First Python Program  Python Tutorial",
+        "id": 44,
+        "start": 106.16,
+        "end": 107.68,
+        "text": " And this is an invalid syntax"
+    },
+    {
+        "audio Number": "4",
+        "audio Name": "Our First Python Program  Python Tutorial",
+        "id": 45,
+        "start": 107.68,
+        "end": 109.28,
+        "text": " Let's run it and see it"
+    },
+    {
+        "audio Number": "4",
+        "audio Name": "Our First Python Program  Python Tutorial",
+        "id": 46,
+        "start": 109.28,
+        "end": 109.96000000000001,
+        "text": " What is this?"
+    },
+    {
+        "audio Number": "4",
+        "audio Name": "Our First Python Program  Python Tutorial",
+        "id": 47,
+        "start": 109.96000000000001,
+        "end": 111.16,
+        "text": " Start with error"
+    },
+    {
+        "audio Number": "4",
+        "audio Name": "Our First Python Program  Python Tutorial",
+        "id": 48,
+        "start": 111.16,
+        "end": 113.16,
+        "text": " Yes, start with error"
+    },
+    {
+        "audio Number": "4",
+        "audio Name": "Our First Python Program  Python Tutorial",
+        "id": 49,
+        "start": 113.16,
+        "end": 115.08,
+        "text": " When we eat, we will learn"
+    },
+    {
+        "audio Number": "4",
+        "audio Name": "Our First Python Program  Python Tutorial",
+        "id": 50,
+        "start": 115.08,
+        "end": 117.24,
+        "text": " So, here you can see, I have written print"
+    },
+    {
+        "audio Number": "4",
+        "audio Name": "Our First Python Program  Python Tutorial",
+        "id": 51,
+        "start": 117.24,
+        "end": 118.92,
+        "text": " I have got a error"
+    },
+    {
+        "audio Number": "4",
+        "audio Name": "Our First Python Program  Python Tutorial",
+        "id": 52,
+        "start": 118.92,
+        "end": 120.44,
+        "text": " Why did I get error in the name?"
+    },
+    {
+        "audio Number": "4",
+        "audio Name": "Our First Python Program  Python Tutorial",
+        "id": 53,
+        "start": 120.44,
+        "end": 122.92,
+        "text": " Python, when you use the print"
+    },
+    {
+        "audio Number": "4",
+        "audio Name": "Our First Python Program  Python Tutorial",
+        "id": 54,
+        "start": 122.92,
+        "end": 126.44,
+        "text": " You have to give an object to it"
+    },
+    {
+        "audio Number": "4",
+        "audio Name": "Our First Python Program  Python Tutorial",
+        "id": 55,
+        "start": 126.44,
+        "end": 128.04,
+        "text": " Hello Word is a valid object"
+    },
+    {
+        "audio Number": "4",
+        "audio Name": "Our First Python Program  Python Tutorial",
+        "id": 56,
+        "start": 128.04,
+        "end": 129.07999999999998,
+        "text": " It is not Python's point"
+    },
+    {
+        "audio Number": "4",
+        "audio Name": "Our First Python Program  Python Tutorial",
+        "id": 57,
+        "start": 129.07999999999998,
+        "end": 130.84,
+        "text": " Python says that I don't know the word"
+    },
+    {
+        "audio Number": "4",
+        "audio Name": "Our First Python Program  Python Tutorial",
+        "id": 58,
+        "start": 130.84,
+        "end": 134.52,
+        "text": " Yes, but if you close a double code"
+    },
+    {
+        "audio Number": "4",
+        "audio Name": "Our First Python Program  Python Tutorial",
+        "id": 59,
+        "start": 134.52,
+        "end": 138.92,
+        "text": " Then you are talking about a string in the name of Python programming"
+    },
+    {
+        "audio Number": "4",
+        "audio Name": "Our First Python Program  Python Tutorial",
+        "id": 60,
+        "start": 138.92,
+        "end": 140.12,
+        "text": " Hello Word is a string"
+    },
+    {
+        "audio Number": "4",
+        "audio Name": "Our First Python Program  Python Tutorial",
+        "id": 61,
+        "start": 140.12,
+        "end": 143.24,
+        "text": " And we have written the first program"
+    },
+    {
+        "audio Number": "4",
+        "audio Name": "Our First Python Program  Python Tutorial",
+        "id": 62,
+        "start": 143.4,
+        "end": 145.4,
+        "text": " Hello Word is looking at us"
+    },
+    {
+        "audio Number": "4",
+        "audio Name": "Our First Python Program  Python Tutorial",
+        "id": 63,
+        "start": 145.4,
+        "end": 147.4,
+        "text": " You are looking at the output"
+    },
+    {
+        "audio Number": "4",
+        "audio Name": "Our First Python Program  Python Tutorial",
+        "id": 64,
+        "start": 147.4,
+        "end": 148.20000000000002,
+        "text": " You are looking at the output"
+    },
+    {
+        "audio Number": "4",
+        "audio Name": "Our First Python Program  Python Tutorial",
+        "id": 65,
+        "start": 148.20000000000002,
+        "end": 149.4,
+        "text": " Let's save the talent"
+    },
+    {
+        "audio Number": "4",
+        "audio Name": "Our First Python Program  Python Tutorial",
+        "id": 66,
+        "start": 149.4,
+        "end": 151.4,
+        "text": " Congratulations, write in the comment"
+    },
+    {
+        "audio Number": "4",
+        "audio Name": "Our First Python Program  Python Tutorial",
+        "id": 67,
+        "start": 151.4,
+        "end": 153.4,
+        "text": " For me, this is the first program"
+    },
+    {
+        "audio Number": "4",
+        "audio Name": "Our First Python Program  Python Tutorial",
+        "id": 68,
+        "start": 153.4,
+        "end": 155.64000000000001,
+        "text": " The character we have written in the name of Python"
+    },
+    {
+        "audio Number": "4",
+        "audio Name": "Our First Python Program  Python Tutorial",
+        "id": 69,
+        "start": 155.64000000000001,
+        "end": 156.84,
+        "text": " It is very big"
+    },
+    {
+        "audio Number": "4",
+        "audio Name": "Our First Python Program  Python Tutorial",
+        "id": 70,
+        "start": 156.84,
+        "end": 158.20000000000002,
+        "text": " So far, so good"
+    },
+    {
+        "audio Number": "4",
+        "audio Name": "Our First Python Program  Python Tutorial",
+        "id": 71,
+        "start": 158.20000000000002,
+        "end": 160.36,
+        "text": " If I write the PRA and T"
+    },
+    {
+        "audio Number": "4",
+        "audio Name": "Our First Python Program  Python Tutorial",
+        "id": 72,
+        "start": 160.36,
+        "end": 162.28,
+        "text": " And then I write the five"
+    },
+    {
+        "audio Number": "4",
+        "audio Name": "Our First Python Program  Python Tutorial",
+        "id": 73,
+        "start": 162.28,
+        "end": 163.8,
+        "text": " Then first I will write the first"
+    },
+    {
+        "audio Number": "4",
+        "audio Name": "Our First Python Program  Python Tutorial",
+        "id": 74,
+        "start": 163.8,
+        "end": 165.48000000000002,
+        "text": " Hello Word, I will write the five"
+    },
+    {
+        "audio Number": "4",
+        "audio Name": "Our First Python Program  Python Tutorial",
+        "id": 75,
+        "start": 165.48000000000002,
+        "end": 166.68,
+        "text": " Then I will write the five"
+    },
+    {
+        "audio Number": "4",
+        "audio Name": "Our First Python Program  Python Tutorial",
+        "id": 76,
+        "start": 167.48000000000002,
+        "end": 169.24,
+        "text": " We have run Python in the terminal"
+    },
+    {
+        "audio Number": "4",
+        "audio Name": "Our First Python Program  Python Tutorial",
+        "id": 77,
+        "start": 169.24,
+        "end": 172.20000000000002,
+        "text": " We saw that when I write Python 3"
+    },
+    {
+        "audio Number": "4",
+        "audio Name": "Our First Python Program  Python Tutorial",
+        "id": 78,
+        "start": 173.16,
+        "end": 175.16,
+        "text": " And then I write the print"
+    },
+    {
+        "audio Number": "4",
+        "audio Name": "Our First Python Program  Python Tutorial",
+        "id": 79,
+        "start": 175.16,
+        "end": 177.16,
+        "text": " Hello Word"
+    },
+    {
+        "audio Number": "4",
+        "audio Name": "Our First Python Program  Python Tutorial",
+        "id": 80,
+        "start": 177.16,
+        "end": 179.16,
+        "text": " I am getting the manual line by line"
+    },
+    {
+        "audio Number": "4",
+        "audio Name": "Our First Python Program  Python Tutorial",
+        "id": 81,
+        "start": 179.16,
+        "end": 181.16,
+        "text": " I want to do it"
+    },
+    {
+        "audio Number": "4",
+        "audio Name": "Our First Python Program  Python Tutorial",
+        "id": 82,
+        "start": 181.16,
+        "end": 183.16,
+        "text": " I am getting the manual"
+    },
+    {
+        "audio Number": "4",
+        "audio Name": "Our First Python Program  Python Tutorial",
+        "id": 83,
+        "start": 183.16,
+        "end": 185.16,
+        "text": " You see, I have typed the first word"
+    },
+    {
+        "audio Number": "4",
+        "audio Name": "Our First Python Program  Python Tutorial",
+        "id": 84,
+        "start": 185.16,
+        "end": 187.16,
+        "text": " After that, I have typed the print 5"
+    },
+    {
+        "audio Number": "4",
+        "audio Name": "Our First Python Program  Python Tutorial",
+        "id": 85,
+        "start": 187.16,
+        "end": 189.16,
+        "text": " Then I have typed the print 5"
+    },
+    {
+        "audio Number": "4",
+        "audio Name": "Our First Python Program  Python Tutorial",
+        "id": 86,
+        "start": 189.16,
+        "end": 191.16,
+        "text": " So, what do I do?"
+    },
+    {
+        "audio Number": "4",
+        "audio Name": "Our First Python Program  Python Tutorial",
+        "id": 87,
+        "start": 191.16,
+        "end": 193.16,
+        "text": " No, I don't need to type it"
+    },
+    {
+        "audio Number": "4",
+        "audio Name": "Our First Python Program  Python Tutorial",
+        "id": 88,
+        "start": 193.16,
+        "end": 195.16,
+        "text": " I can make a script"
+    },
+    {
+        "audio Number": "4",
+        "audio Name": "Our First Python Program  Python Tutorial",
+        "id": 89,
+        "start": 195.16,
+        "end": 197.16,
+        "text": " So, I made a script"
+    },
+    {
+        "audio Number": "4",
+        "audio Name": "Our First Python Program  Python Tutorial",
+        "id": 90,
+        "start": 197.16,
+        "end": 199.16,
+        "text": " The name of the name mean.py script"
+    },
+    {
+        "audio Number": "4",
+        "audio Name": "Our First Python Program  Python Tutorial",
+        "id": 91,
+        "start": 199.16,
+        "end": 201.16,
+        "text": " Means that the line by line execution"
+    },
+    {
+        "audio Number": "4",
+        "audio Name": "Our First Python Program  Python Tutorial",
+        "id": 92,
+        "start": 202.12,
+        "end": 204.12,
+        "text": " If I write the first word in the code"
+    },
+    {
+        "audio Number": "4",
+        "audio Name": "Our First Python Program  Python Tutorial",
+        "id": 93,
+        "start": 204.12,
+        "end": 206.12,
+        "text": " Then I will write the print 5"
+    },
+    {
+        "audio Number": "4",
+        "audio Name": "Our First Python Program  Python Tutorial",
+        "id": 94,
+        "start": 206.12,
+        "end": 208.12,
+        "text": " And then I will execute the print"
+    },
+    {
+        "audio Number": "4",
+        "audio Name": "Our First Python Program  Python Tutorial",
+        "id": 95,
+        "start": 208.12,
+        "end": 210.12,
+        "text": " And as I know"
+    },
+    {
+        "audio Number": "4",
+        "audio Name": "Our First Python Program  Python Tutorial",
+        "id": 96,
+        "start": 210.12,
+        "end": 212.12,
+        "text": " I will write the print by"
+    },
+    {
+        "audio Number": "4",
+        "audio Name": "Our First Python Program  Python Tutorial",
+        "id": 97,
+        "start": 212.12,
+        "end": 214.12,
+        "text": " I will write it like this"
+    },
+    {
+        "audio Number": "4",
+        "audio Name": "Our First Python Program  Python Tutorial",
+        "id": 98,
+        "start": 214.12,
+        "end": 216.12,
+        "text": " Then I will write the first word"
+    },
+    {
+        "audio Number": "4",
+        "audio Name": "Our First Python Program  Python Tutorial",
+        "id": 99,
+        "start": 216.12,
+        "end": 218.12,
+        "text": " Then I will write the five"
+    },
+    {
+        "audio Number": "4",
+        "audio Name": "Our First Python Program  Python Tutorial",
+        "id": 100,
+        "start": 218.12,
+        "end": 220.12,
+        "text": " Because the script is doing the line by line"
+    },
+    {
+        "audio Number": "4",
+        "audio Name": "Our First Python Program  Python Tutorial",
+        "id": 101,
+        "start": 220.12,
+        "end": 222.12,
+        "text": " Now, how the print is written"
+    },
+    {
+        "audio Number": "4",
+        "audio Name": "Our First Python Program  Python Tutorial",
+        "id": 102,
+        "start": 222.12,
+        "end": 224.12,
+        "text": " We don't want to go into this implementation"
+    },
+    {
+        "audio Number": "4",
+        "audio Name": "Our First Python Program  Python Tutorial",
+        "id": 103,
+        "start": 224.12,
+        "end": 226.12,
+        "text": " If you want to know"
+    },
+    {
+        "audio Number": "4",
+        "audio Name": "Our First Python Program  Python Tutorial",
+        "id": 104,
+        "start": 226.12,
+        "end": 228.12,
+        "text": " What other uses are"
+    },
+    {
+        "audio Number": "4",
+        "audio Name": "Our First Python Program  Python Tutorial",
+        "id": 105,
+        "start": 228.12,
+        "end": 230.12,
+        "text": " You see, this is the letter"
+    },
+    {
+        "audio Number": "4",
+        "audio Name": "Our First Python Program  Python Tutorial",
+        "id": 106,
+        "start": 230.12,
+        "end": 232.12,
+        "text": " If you have taken the mouse here, then I will tell you"
+    },
+    {
+        "audio Number": "4",
+        "audio Name": "Our First Python Program  Python Tutorial",
+        "id": 107,
+        "start": 232.12,
+        "end": 234.12,
+        "text": " Please give the values"
+    },
+    {
+        "audio Number": "4",
+        "audio Name": "Our First Python Program  Python Tutorial",
+        "id": 108,
+        "start": 234.12,
+        "end": 236.12,
+        "text": " The object is there"
+    },
+    {
+        "audio Number": "4",
+        "audio Name": "Our First Python Program  Python Tutorial",
+        "id": 109,
+        "start": 236.12,
+        "end": 238.12,
+        "text": " You can give multiple values"
+    },
+    {
+        "audio Number": "4",
+        "audio Name": "Our First Python Program  Python Tutorial",
+        "id": 110,
+        "start": 238.12,
+        "end": 240.12,
+        "text": " Like this"
+    },
+    {
+        "audio Number": "4",
+        "audio Name": "Our First Python Program  Python Tutorial",
+        "id": 111,
+        "start": 240.12,
+        "end": 242.12,
+        "text": " You see, the space is 7"
+    },
+    {
+        "audio Number": "4",
+        "audio Name": "Our First Python Program  Python Tutorial",
+        "id": 112,
+        "start": 242.12,
+        "end": 244.12,
+        "text": " Then the next statement is executed"
+    },
+    {
+        "audio Number": "4",
+        "audio Name": "Our First Python Program  Python Tutorial",
+        "id": 113,
+        "start": 244.12,
+        "end": 246.12,
+        "text": " Then the next execute"
+    },
+    {
+        "audio Number": "4",
+        "audio Name": "Our First Python Program  Python Tutorial",
+        "id": 114,
+        "start": 246.12,
+        "end": 248.12,
+        "text": " And the line by line is the script"
+    },
+    {
+        "audio Number": "4",
+        "audio Name": "Our First Python Program  Python Tutorial",
+        "id": 115,
+        "start": 248.12,
+        "end": 250.12,
+        "text": " Will we only print the programming language"
+    },
+    {
+        "audio Number": "4",
+        "audio Name": "Our First Python Program  Python Tutorial",
+        "id": 116,
+        "start": 250.12,
+        "end": 252.12,
+        "text": " From the side"
+    },
+    {
+        "audio Number": "4",
+        "audio Name": "Our First Python Program  Python Tutorial",
+        "id": 117,
+        "start": 252.12,
+        "end": 254.12,
+        "text": " No, we can only print"
+    },
+    {
+        "audio Number": "4",
+        "audio Name": "Our First Python Program  Python Tutorial",
+        "id": 118,
+        "start": 254.12,
+        "end": 256.12,
+        "text": " We can see many things"
+    },
+    {
+        "audio Number": "4",
+        "audio Name": "Our First Python Program  Python Tutorial",
+        "id": 119,
+        "start": 256.12,
+        "end": 258.12,
+        "text": " And this is the score"
+    },
+    {
+        "audio Number": "4",
+        "audio Name": "Our First Python Program  Python Tutorial",
+        "id": 120,
+        "start": 258.12,
+        "end": 260.12,
+        "text": " We will tell you what we will do"
+    },
+    {
+        "audio Number": "4",
+        "audio Name": "Our First Python Program  Python Tutorial",
+        "id": 121,
+        "start": 260.12,
+        "end": 262.12,
+        "text": " But we will start"
+    },
+    {
+        "audio Number": "4",
+        "audio Name": "Our First Python Program  Python Tutorial",
+        "id": 122,
+        "start": 262.12,
+        "end": 264.12,
+        "text": " Our first Python program is"
+    },
+    {
+        "audio Number": "4",
+        "audio Name": "Our First Python Program  Python Tutorial",
+        "id": 123,
+        "start": 264.12,
+        "end": 266.12,
+        "text": " What is the script"
+    },
+    {
+        "audio Number": "4",
+        "audio Name": "Our First Python Program  Python Tutorial",
+        "id": 124,
+        "start": 266.12,
+        "end": 268.12,
+        "text": " And when we execute a command"
+    },
+    {
+        "audio Number": "4",
+        "audio Name": "Our First Python Program  Python Tutorial",
+        "id": 125,
+        "start": 268.12,
+        "end": 270.12,
+        "text": " We will give the line by line"
+    },
+    {
+        "audio Number": "4",
+        "audio Name": "Our First Python Program  Python Tutorial",
+        "id": 126,
+        "start": 270.12,
+        "end": 272.12,
+        "text": " Python Interpreter"
+    },
+    {
+        "audio Number": "4",
+        "audio Name": "Our First Python Program  Python Tutorial",
+        "id": 127,
+        "start": 272.12,
+        "end": 274.12,
+        "text": " In the Rappl"
+    },
+    {
+        "audio Number": "4",
+        "audio Name": "Our First Python Program  Python Tutorial",
+        "id": 128,
+        "start": 274.12,
+        "end": 276.12,
+        "text": " When we write Python 3"
+    },
+    {
+        "audio Number": "4",
+        "audio Name": "Our First Python Program  Python Tutorial",
+        "id": 129,
+        "start": 276.12,
+        "end": 278.12,
+        "text": " Python 3"
+    },
+    {
+        "audio Number": "4",
+        "audio Name": "Our First Python Program  Python Tutorial",
+        "id": 130,
+        "start": 278.12,
+        "end": 280.12,
+        "text": " This is a read-evaluate print loop"
+    },
+    {
+        "audio Number": "4",
+        "audio Name": "Our First Python Program  Python Tutorial",
+        "id": 131,
+        "start": 280.12,
+        "end": 282.12,
+        "text": " I will write it 8 plus 9"
+    },
+    {
+        "audio Number": "4",
+        "audio Name": "Our First Python Program  Python Tutorial",
+        "id": 132,
+        "start": 282.12,
+        "end": 284.12,
+        "text": " Then I will write it 17"
+    },
+    {
+        "audio Number": "4",
+        "audio Name": "Our First Python Program  Python Tutorial",
+        "id": 133,
+        "start": 284.12,
+        "end": 286.12,
+        "text": " But after that, I will write something else"
+    },
+    {
+        "audio Number": "4",
+        "audio Name": "Our First Python Program  Python Tutorial",
+        "id": 134,
+        "start": 286.12,
+        "end": 288.12,
+        "text": " I will write it in the output"
+    },
+    {
+        "audio Number": "4",
+        "audio Name": "Our First Python Program  Python Tutorial",
+        "id": 135,
+        "start": 288.12,
+        "end": 290.12,
+        "text": " I will write it in the output"
+    },
+    {
+        "audio Number": "4",
+        "audio Name": "Our First Python Program  Python Tutorial",
+        "id": 136,
+        "start": 290.12,
+        "end": 292.12,
+        "text": " Ideally, we don't want to do this"
+    },
+    {
+        "audio Number": "4",
+        "audio Name": "Our First Python Program  Python Tutorial",
+        "id": 137,
+        "start": 292.12,
+        "end": 296.12,
+        "text": " Ideally, we want to process the sequence of instructions"
+    },
+    {
+        "audio Number": "4",
+        "audio Name": "Our First Python Program  Python Tutorial",
+        "id": 138,
+        "start": 296.12,
+        "end": 298.12,
+        "text": " We want to say that"
+    },
+    {
+        "audio Number": "4",
+        "audio Name": "Our First Python Program  Python Tutorial",
+        "id": 139,
+        "start": 298.12,
+        "end": 300.12,
+        "text": " Python is working"
+    },
+    {
+        "audio Number": "4",
+        "audio Name": "Our First Python Program  Python Tutorial",
+        "id": 140,
+        "start": 300.12,
+        "end": 302.12,
+        "text": " We want to execute this first"
+    },
+    {
+        "audio Number": "4",
+        "audio Name": "Our First Python Program  Python Tutorial",
+        "id": 141,
+        "start": 302.12,
+        "end": 304.12,
+        "text": " Then execute this"
+    },
+    {
+        "audio Number": "4",
+        "audio Name": "Our First Python Program  Python Tutorial",
+        "id": 142,
+        "start": 304.12,
+        "end": 306.12,
+        "text": " And I bought 10 rupees"
+    },
+    {
+        "audio Number": "4",
+        "audio Name": "Our First Python Program  Python Tutorial",
+        "id": 143,
+        "start": 306.12,
+        "end": 308.12,
+        "text": " Kilo of Bindi"
+    },
+    {
+        "audio Number": "4",
+        "audio Name": "Our First Python Program  Python Tutorial",
+        "id": 144,
+        "start": 308.12,
+        "end": 310.12,
+        "text": " And I bought 5 Kilo"
+    },
+    {
+        "audio Number": "4",
+        "audio Name": "Our First Python Program  Python Tutorial",
+        "id": 145,
+        "start": 310.12,
+        "end": 312.12,
+        "text": " Or I bought 17 rupees"
+    },
+    {
+        "audio Number": "4",
+        "audio Name": "Our First Python Program  Python Tutorial",
+        "id": 146,
+        "start": 312.12,
+        "end": 314.12,
+        "text": " Kilo of Bindi"
+    },
+    {
+        "audio Number": "4",
+        "audio Name": "Our First Python Program  Python Tutorial",
+        "id": 147,
+        "start": 314.12,
+        "end": 318.12,
+        "text": " So I will say that 5 Kilo of Bindi is 17"
+    },
+    {
+        "audio Number": "4",
+        "audio Name": "Our First Python Program  Python Tutorial",
+        "id": 148,
+        "start": 318.12,
+        "end": 322.12,
+        "text": " And I bought 13 Kilo of Bindi"
+    },
+    {
+        "audio Number": "4",
+        "audio Name": "Our First Python Program  Python Tutorial",
+        "id": 149,
+        "start": 322.12,
+        "end": 324.12,
+        "text": " So how much will Python tell"
+    },
+    {
+        "audio Number": "4",
+        "audio Name": "Our First Python Program  Python Tutorial",
+        "id": 150,
+        "start": 324.12,
+        "end": 326.12,
+        "text": " You can do some computations in the App"
+    },
+    {
+        "audio Number": "4",
+        "audio Name": "Our First Python Program  Python Tutorial",
+        "id": 151,
+        "start": 326.12,
+        "end": 328.12,
+        "text": " For multiplication, you have to write star"
+    },
+    {
+        "audio Number": "4",
+        "audio Name": "Our First Python Program  Python Tutorial",
+        "id": 152,
+        "start": 328.12,
+        "end": 330.12,
+        "text": " Don't write x"
+    },
+    {
+        "audio Number": "4",
+        "audio Name": "Our First Python Program  Python Tutorial",
+        "id": 153,
+        "start": 330.12,
+        "end": 332.12,
+        "text": " For the star, you have to write star"
+    },
+    {
+        "audio Number": "4",
+        "audio Name": "Our First Python Program  Python Tutorial",
+        "id": 154,
+        "start": 332.12,
+        "end": 334.12,
+        "text": " It is the same for the divide"
+    },
+    {
+        "audio Number": "4",
+        "audio Name": "Our First Python Program  Python Tutorial",
+        "id": 155,
+        "start": 334.12,
+        "end": 336.12,
+        "text": " And then plus and minus"
+    },
+    {
+        "audio Number": "4",
+        "audio Name": "Our First Python Program  Python Tutorial",
+        "id": 156,
+        "start": 336.12,
+        "end": 338.12,
+        "text": " If you try to do this"
+    },
+    {
+        "audio Number": "4",
+        "audio Name": "Our First Python Program  Python Tutorial",
+        "id": 157,
+        "start": 338.12,
+        "end": 340.12,
+        "text": " But you can do it in 21"
+    },
+    {
+        "audio Number": "4",
+        "audio Name": "Our First Python Program  Python Tutorial",
+        "id": 158,
+        "start": 340.12,
+        "end": 342.12,
+        "text": " I bought it in the same way"
+    },
+    {
+        "audio Number": "4",
+        "audio Name": "Our First Python Program  Python Tutorial",
+        "id": 159,
+        "start": 342.12,
+        "end": 344.12,
+        "text": " So by the way, you can do some computations"
+    },
+    {
+        "audio Number": "4",
+        "audio Name": "Our First Python Program  Python Tutorial",
+        "id": 160,
+        "start": 344.12,
+        "end": 346.12,
+        "text": " In the coming videos"
+    },
+    {
+        "audio Number": "4",
+        "audio Name": "Our First Python Program  Python Tutorial",
+        "id": 161,
+        "start": 346.12,
+        "end": 348.12,
+        "text": " We will learn more things"
+    },
+    {
+        "audio Number": "4",
+        "audio Name": "Our First Python Program  Python Tutorial",
+        "id": 162,
+        "start": 348.12,
+        "end": 350.12,
+        "text": " In this course, I want to tell you"
+    },
+    {
+        "audio Number": "4",
+        "audio Name": "Our First Python Program  Python Tutorial",
+        "id": 163,
+        "start": 350.12,
+        "end": 352.12,
+        "text": " Which course is not for this"
+    },
+    {
+        "audio Number": "4",
+        "audio Name": "Our First Python Program  Python Tutorial",
+        "id": 164,
+        "start": 352.12,
+        "end": 354.12,
+        "text": " If you can't do daily consistent"
+    },
+    {
+        "audio Number": "4",
+        "audio Name": "Our First Python Program  Python Tutorial",
+        "id": 165,
+        "start": 354.12,
+        "end": 356.12,
+        "text": " Or you want to do things in short cut"
+    },
+    {
+        "audio Number": "4",
+        "audio Name": "Our First Python Program  Python Tutorial",
+        "id": 166,
+        "start": 356.12,
+        "end": 358.12,
+        "text": " Or this course is not for you"
+    },
+    {
+        "audio Number": "4",
+        "audio Name": "Our First Python Program  Python Tutorial",
+        "id": 167,
+        "start": 358.12,
+        "end": 360.12,
+        "text": " Because this course is a demand"
+    },
+    {
+        "audio Number": "4",
+        "audio Name": "Our First Python Program  Python Tutorial",
+        "id": 168,
+        "start": 360.12,
+        "end": 362.12,
+        "text": " Consistency"
+    },
+    {
+        "audio Number": "4",
+        "audio Name": "Our First Python Program  Python Tutorial",
+        "id": 169,
+        "start": 362.12,
+        "end": 364.12,
+        "text": " Or you practice"
+    },
+    {
+        "audio Number": "4",
+        "audio Name": "Our First Python Program  Python Tutorial",
+        "id": 170,
+        "start": 364.12,
+        "end": 366.12,
+        "text": " And watch your time"
+    },
+    {
+        "audio Number": "4",
+        "audio Name": "Our First Python Program  Python Tutorial",
+        "id": 171,
+        "start": 366.12,
+        "end": 368.12,
+        "text": " And come out of the day and come"
+    },
+    {
+        "audio Number": "4",
+        "audio Name": "Our First Python Program  Python Tutorial",
+        "id": 172,
+        "start": 368.12,
+        "end": 370.12,
+        "text": " And complete the code challenge"
+    },
+    {
+        "audio Number": "4",
+        "audio Name": "Our First Python Program  Python Tutorial",
+        "id": 173,
+        "start": 370.12,
+        "end": 372.12,
+        "text": " And go to your attenders"
+    },
+    {
+        "audio Number": "4",
+        "audio Name": "Our First Python Program  Python Tutorial",
+        "id": 174,
+        "start": 372.12,
+        "end": 374.12,
+        "text": " And give them your attendance in the comment"
+    },
+    {
+        "audio Number": "4",
+        "audio Name": "Our First Python Program  Python Tutorial",
+        "id": 175,
+        "start": 374.12,
+        "end": 376.12,
+        "text": " I will show you in the present"
+    },
+    {
+        "audio Number": "4",
+        "audio Name": "Our First Python Program  Python Tutorial",
+        "id": 176,
+        "start": 376.12,
+        "end": 378.12,
+        "text": " If you want to learn more"
+    },
+    {
+        "audio Number": "4",
+        "audio Name": "Our First Python Program  Python Tutorial",
+        "id": 177,
+        "start": 378.12,
+        "end": 380.12,
+        "text": " And don't practice"
+    },
+    {
+        "audio Number": "4",
+        "audio Name": "Our First Python Program  Python Tutorial",
+        "id": 178,
+        "start": 380.12,
+        "end": 382.12,
+        "text": " And don't practice for a course"
+    },
+    {
+        "audio Number": "4",
+        "audio Name": "Our First Python Program  Python Tutorial",
+        "id": 179,
+        "start": 382.12,
+        "end": 384.12,
+        "text": " Because it is a demand"
+    },
+    {
+        "audio Number": "4",
+        "audio Name": "Our First Python Program  Python Tutorial",
+        "id": 180,
+        "start": 384.12,
+        "end": 386.12,
+        "text": " For a practice, no elevator"
+    },
+    {
+        "audio Number": "4",
+        "audio Name": "Our First Python Program  Python Tutorial",
+        "id": 181,
+        "start": 386.12,
+        "end": 388.12,
+        "text": " You will have to take stairs"
+    },
+    {
+        "audio Number": "4",
+        "audio Name": "Our First Python Program  Python Tutorial",
+        "id": 182,
+        "start": 388.12,
+        "end": 390.12,
+        "text": " And this is the stairs"
+    },
+    {
+        "audio Number": "4",
+        "audio Name": "Our First Python Program  Python Tutorial",
+        "id": 183,
+        "start": 390.12,
+        "end": 392.12,
+        "text": " And you have to walk in the city for 100 days"
+    },
+    {
+        "audio Number": "4",
+        "audio Name": "Our First Python Program  Python Tutorial",
+        "id": 184,
+        "start": 392.12,
+        "end": 394.12,
+        "text": " And trust me, it will be worth it at the end"
+    },
+    {
+        "audio Number": "4",
+        "audio Name": "Our First Python Program  Python Tutorial",
+        "id": 185,
+        "start": 394.12,
+        "end": 396.12,
+        "text": " I will tell you the experience of my years"
+    },
+    {
+        "audio Number": "4",
+        "audio Name": "Our First Python Program  Python Tutorial",
+        "id": 186,
+        "start": 396.12,
+        "end": 398.12,
+        "text": " And I will tell you the experience"
+    },
+    {
+        "audio Number": "4",
+        "audio Name": "Our First Python Program  Python Tutorial",
+        "id": 187,
+        "start": 398.12,
+        "end": 400.12,
+        "text": " Which I have been learning for a long time"
+    },
+    {
+        "audio Number": "4",
+        "audio Name": "Our First Python Program  Python Tutorial",
+        "id": 188,
+        "start": 400.12,
+        "end": 402.12,
+        "text": " And coming out of the video"
+    },
+    {
+        "audio Number": "4",
+        "audio Name": "Our First Python Program  Python Tutorial",
+        "id": 189,
+        "start": 402.12,
+        "end": 404.12,
+        "text": " We will actually coding"
+    },
+    {
+        "audio Number": "4",
+        "audio Name": "Our First Python Program  Python Tutorial",
+        "id": 190,
+        "start": 404.12,
+        "end": 406.12,
+        "text": " We will write all the codes over the next few videos"
+    },
+    {
+        "audio Number": "4",
+        "audio Name": "Our First Python Program  Python Tutorial",
+        "id": 191,
+        "start": 406.12,
+        "end": 408.12,
+        "text": " And in fact"
+    },
+    {
+        "audio Number": "4",
+        "audio Name": "Our First Python Program  Python Tutorial",
+        "id": 192,
+        "start": 408.12,
+        "end": 410.12,
+        "text": " Over the next"
+    },
+    {
+        "audio Number": "4",
+        "audio Name": "Our First Python Program  Python Tutorial",
+        "id": 193,
+        "start": 410.12,
+        "end": 412.12,
+        "text": " We will challenge you in 100 days"
+    },
+    {
+        "audio Number": "4",
+        "audio Name": "Our First Python Program  Python Tutorial",
+        "id": 194,
+        "start": 412.12,
+        "end": 414.12,
+        "text": " And if you don't do the playlist access"
+    },
+    {
+        "audio Number": "4",
+        "audio Name": "Our First Python Program  Python Tutorial",
+        "id": 195,
+        "start": 414.12,
+        "end": 416.12,
+        "text": " If you don't do the playlist access"
+    },
+    {
+        "audio Number": "4",
+        "audio Name": "Our First Python Program  Python Tutorial",
+        "id": 196,
+        "start": 416.12,
+        "end": 418.12,
+        "text": " Then do do the book and save it"
+    },
+    {
+        "audio Number": "4",
+        "audio Name": "Our First Python Program  Python Tutorial",
+        "id": 197,
+        "start": 418.12,
+        "end": 420.12,
+        "text": " And in this video"
+    },
+    {
+        "audio Number": "4",
+        "audio Name": "Our First Python Program  Python Tutorial",
+        "id": 198,
+        "start": 420.12,
+        "end": 422.12,
+        "text": " Thank you so much guys for watching this video"
+    },
+    {
+        "audio Number": "4",
+        "audio Name": "Our First Python Program  Python Tutorial",
+        "id": 199,
+        "start": 422.12,
+        "end": 424.12,
+        "text": " And I will see you"
+    },
+    {
+        "audio Number": "4",
+        "audio Name": "Our First Python Program  Python Tutorial",
+        "id": 200,
+        "start": 424.12,
+        "end": 426.12,
+        "text": " Next time"
+    }
+]

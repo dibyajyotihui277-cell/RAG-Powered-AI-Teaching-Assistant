@@ -1,0 +1,2306 @@
+[
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 0,
+        "start": 0.0,
+        "end": 7.2,
+        "text": " We will talk about the modules in today's video and what is the pip?"
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 1,
+        "start": 7.2,
+        "end": 10.0,
+        "text": " The modules are basically used by the other codes."
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 2,
+        "start": 10.0,
+        "end": 15.200000000000001,
+        "text": " You can use the code in your Python program."
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 3,
+        "start": 15.200000000000001,
+        "end": 16.6,
+        "text": " There are two modules."
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 4,
+        "start": 16.6,
+        "end": 19.8,
+        "text": " There are built-in modules and there are external modules."
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 5,
+        "start": 19.8,
+        "end": 21.8,
+        "text": " They are installed by the pip."
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 6,
+        "start": 21.8,
+        "end": 24.8,
+        "text": " The external modules are the codes that are written by people."
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 7,
+        "start": 24.8,
+        "end": 28.400000000000002,
+        "text": " And they want you to use the code in your Python program."
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 8,
+        "start": 28.4,
+        "end": 30.4,
+        "text": " I am using this phone."
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 9,
+        "start": 30.4,
+        "end": 32.4,
+        "text": " What is the use of this phone?"
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 10,
+        "start": 32.4,
+        "end": 34.4,
+        "text": " How is it working?"
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 11,
+        "start": 34.4,
+        "end": 36.4,
+        "text": " I don't know. I am able to use this phone."
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 12,
+        "start": 36.4,
+        "end": 38.4,
+        "text": " This is an external module."
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 13,
+        "start": 38.4,
+        "end": 40.4,
+        "text": " I don't know what is the implementation of this."
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 14,
+        "start": 40.4,
+        "end": 41.4,
+        "text": " But I am able to use it."
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 15,
+        "start": 41.4,
+        "end": 43.4,
+        "text": " Built-in module is the other hand."
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 16,
+        "start": 43.4,
+        "end": 46.4,
+        "text": " There are some modules that are used by the pip and programming language."
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 17,
+        "start": 46.4,
+        "end": 49.4,
+        "text": " And you don't need to install it externally."
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 18,
+        "start": 49.4,
+        "end": 52.4,
+        "text": " We will take the modules into pre-agments because"
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 19,
+        "start": 52.4,
+        "end": 55.4,
+        "text": " we don't want to code with the correct code."
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 20,
+        "start": 55.4,
+        "end": 58.4,
+        "text": " You are working in a big machine learning program."
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 21,
+        "start": 58.4,
+        "end": 60.4,
+        "text": " You are making some artificial intelligence."
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 22,
+        "start": 60.4,
+        "end": 65.4,
+        "text": " You don't want to take out 10 numbers of the number of the program."
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 23,
+        "start": 65.4,
+        "end": 68.4,
+        "text": " You can use the number of the number of the geometric mean."
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 24,
+        "start": 68.4,
+        "end": 73.4,
+        "text": " This is the code that is written by the modules."
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 25,
+        "start": 73.4,
+        "end": 76.4,
+        "text": " It is well tested and it is written by experts."
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 26,
+        "start": 76.4,
+        "end": 78.4,
+        "text": " Because many people have used it."
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 27,
+        "start": 78.4,
+        "end": 80.4,
+        "text": " There are many errors in it."
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 28,
+        "start": 80.4,
+        "end": 83.4,
+        "text": " If you want to write the program with this crash,"
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 29,
+        "start": 83.4,
+        "end": 85.4,
+        "text": " you can use it for your understanding."
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 30,
+        "start": 85.4,
+        "end": 87.4,
+        "text": " But if you want to use modules,"
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 31,
+        "start": 87.4,
+        "end": 91.4,
+        "text": " you will have time, efforts and you will have to work on something big."
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 32,
+        "start": 91.4,
+        "end": 93.4,
+        "text": " Let's go to the computer screen."
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 33,
+        "start": 93.4,
+        "end": 96.4,
+        "text": " We will install some modules and see how all these work."
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 34,
+        "start": 96.4,
+        "end": 98.4,
+        "text": " Let's get started."
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 35,
+        "start": 107.4,
+        "end": 109.4,
+        "text": " So guys, I have opened my computer screen"
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 36,
+        "start": 109.4,
+        "end": 112.4,
+        "text": " and open my day 3 Raffle here."
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 37,
+        "start": 112.4,
+        "end": 116.4,
+        "text": " You will see the video that I am recording."
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 38,
+        "start": 116.4,
+        "end": 119.4,
+        "text": " But because I am not recording this video here."
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 39,
+        "start": 119.4,
+        "end": 121.4,
+        "text": " You will see the video here."
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 40,
+        "start": 121.4,
+        "end": 123.4,
+        "text": " I will tell you the video later."
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 41,
+        "start": 123.4,
+        "end": 126.4,
+        "text": " I will adjust it in the same way."
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 42,
+        "start": 126.4,
+        "end": 129.4,
+        "text": " You can adjust it in your own way."
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 43,
+        "start": 129.4,
+        "end": 133.4,
+        "text": " I want to tell you what modules are written in Python."
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 44,
+        "start": 133.4,
+        "end": 138.4,
+        "text": " Whenever you write a programming language in Python,"
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 45,
+        "start": 138.4,
+        "end": 140.4,
+        "text": " you can write it in two ways."
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 46,
+        "start": 140.4,
+        "end": 143.4,
+        "text": " You can write it in your computer screen."
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 47,
+        "start": 143.4,
+        "end": 146.4,
+        "text": " You can write it in your computer screen."
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 48,
+        "start": 146.4,
+        "end": 149.4,
+        "text": " You can write it in your computer screen."
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 49,
+        "start": 149.4,
+        "end": 151.4,
+        "text": " You will get a utility."
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 50,
+        "start": 151.4,
+        "end": 153.4,
+        "text": " Because I am a Mac,"
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 51,
+        "start": 153.4,
+        "end": 155.4,
+        "text": " so I will work on my paper 3."
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 52,
+        "start": 155.4,
+        "end": 158.4,
+        "text": " If you are a Mac, you will work on my paper 3."
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 53,
+        "start": 158.4,
+        "end": 161.4,
+        "text": " But you can see that I have written a paper 3."
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 54,
+        "start": 161.4,
+        "end": 163.4,
+        "text": " I have found many things here."
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 55,
+        "start": 163.4,
+        "end": 165.4,
+        "text": " If I write it in my computer screen,"
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 56,
+        "start": 165.4,
+        "end": 167.4,
+        "text": " I will write it in my computer screen."
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 57,
+        "start": 167.4,
+        "end": 169.4,
+        "text": " What is the use of pandas?"
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 58,
+        "start": 169.4,
+        "end": 173.4,
+        "text": " You can see that the collecting pandas is downloading."
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 59,
+        "start": 173.4,
+        "end": 177.4,
+        "text": " 1.1 mbpsc package is also running on the explainer."
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 60,
+        "start": 177.4,
+        "end": 180.4,
+        "text": " When I write a paper install pandas,"
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 61,
+        "start": 180.4,
+        "end": 182.4,
+        "text": " I will give a command to my paper"
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 62,
+        "start": 182.4,
+        "end": 185.4,
+        "text": " to install a package in pandas."
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 63,
+        "start": 185.4,
+        "end": 187.4,
+        "text": " What is the use of pandas?"
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 64,
+        "start": 187.4,
+        "end": 189.4,
+        "text": " You can see the library of data analysis."
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 65,
+        "start": 189.4,
+        "end": 194.4,
+        "text": " But let me tell you that you can use all the modules."
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 66,
+        "start": 194.4,
+        "end": 196.4,
+        "text": " I have used pandas."
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 67,
+        "start": 196.4,
+        "end": 200.4,
+        "text": " Now I will explain the built-in modules and external modules."
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 68,
+        "start": 200.4,
+        "end": 204.4,
+        "text": " When you were young, your mom used to send you the data."
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 69,
+        "start": 204.4,
+        "end": 209.4,
+        "text": " She used to take milk, curd or bread."
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 70,
+        "start": 209.4,
+        "end": 213.4,
+        "text": " She used to give you the package in your home."
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 71,
+        "start": 213.4,
+        "end": 216.4,
+        "text": " You would have to use the package in your home."
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 72,
+        "start": 216.4,
+        "end": 219.4,
+        "text": " She used to give you the package in your home."
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 73,
+        "start": 219.4,
+        "end": 222.4,
+        "text": " She used to give every thing in her home."
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 74,
+        "start": 222.4,
+        "end": 225.4,
+        "text": " She used to bring everything from the internet"
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 75,
+        "start": 225.4,
+        "end": 227.4,
+        "text": " and she used to install powerful Python and entrar-butter."
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 76,
+        "start": 227.4,
+        "end": 230.4,
+        "text": " And in the same way, you installed pandas as you can see."
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 77,
+        "start": 230.4,
+        "end": 232.4,
+        "text": " Now I can use it as soon as I can."
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 78,
+        "start": 232.4,
+        "end": 235.4,
+        "text": " You need to get everything from it."
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 79,
+        "start": 236.4,
+        "end": 237.4,
+        "text": " If you are an refugees ring,"
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 80,
+        "start": 237.4,
+        "end": 239.4,
+        "text": " then\u7532 NE re\u0430\u0439ta should be one remaining person."
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 81,
+        "start": 239.4,
+        "end": 242.4,
+        "text": " If you have re Deutschen,"
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 82,
+        "start": 242.4,
+        "end": 244.4,
+        "text": " it can smell like a bulldog dog."
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 83,
+        "start": 244.4,
+        "end": 246.4,
+        "text": " When one is at home,"
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 84,
+        "start": 246.4,
+        "end": 253.4,
+        "text": " There is a swedeh in every house, there is a plait in every house, so all the Brayton modules are available in every house."
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 85,
+        "start": 253.4,
+        "end": 255.4,
+        "text": " So, you don't need to take it out every time."
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 86,
+        "start": 255.4,
+        "end": 258.4,
+        "text": " Similarly, Brayton modules work with external modules."
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 87,
+        "start": 258.4,
+        "end": 261.4,
+        "text": " So, all modules we are installing are installed by PIP."
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 88,
+        "start": 261.4,
+        "end": 265.4,
+        "text": " And, if I write Python 3 here, and if you write in Windows,"
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 89,
+        "start": 265.4,
+        "end": 270.4,
+        "text": " then you can see Python 3.1, which way to see it, I will definitely zoom in."
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 90,
+        "start": 270.4,
+        "end": 275.4,
+        "text": " Okay, so if I write here import pandas, then you will see that I don't get to see it."
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 91,
+        "start": 275.4,
+        "end": 280.4,
+        "text": " But, if I write here import, aske learn, then I will see that I have got to see it."
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 92,
+        "start": 280.4,
+        "end": 283.4,
+        "text": " Module note pounder and no module named aske learn."
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 93,
+        "start": 283.4,
+        "end": 286.4,
+        "text": " So, this module is not in my computer."
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 94,
+        "start": 286.4,
+        "end": 289.4,
+        "text": " Now, you guys are getting attention, what are these things?"
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 95,
+        "start": 289.4,
+        "end": 295.4,
+        "text": " You will not understand, I know, just for understanding that I am using modules like this."
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 96,
+        "start": 295.4,
+        "end": 298.4,
+        "text": " So, I will write out the exit from Python to Rappl."
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 97,
+        "start": 298.4,
+        "end": 302.4,
+        "text": " Now, if I want to install aske learn, then I will write PIP 3 install,"
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 98,
+        "start": 302.4,
+        "end": 307.4,
+        "text": " I will write aske learn, but I will install aske learn,"
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 99,
+        "start": 307.4,
+        "end": 311.4,
+        "text": " so you can see, this is installing, and it is getting very good speed."
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 100,
+        "start": 311.4,
+        "end": 315.4,
+        "text": " And, now, if I write Python 3.1, then I will learn aske learn."
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 101,
+        "start": 315.4,
+        "end": 316.4,
+        "text": " So, this will be my work."
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 102,
+        "start": 316.4,
+        "end": 319.4,
+        "text": " This is a dependency, which is installed, which may take time."
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 103,
+        "start": 319.4,
+        "end": 321.4,
+        "text": " So, what is the machine learning library?"
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 104,
+        "start": 321.4,
+        "end": 324.4,
+        "text": " Is it not just yet used?"
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 105,
+        "start": 324.4,
+        "end": 328.4,
+        "text": " So, if I write here aske learn, then you guys will get to see here."
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 106,
+        "start": 328.4,
+        "end": 331.4,
+        "text": " I will write here aske learn, and I will write aske learn,"
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 107,
+        "start": 331.4,
+        "end": 334.4,
+        "text": " so you can see, this is the machine learning library in Python."
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 108,
+        "start": 334.4,
+        "end": 337.4,
+        "text": " You guys will get attention, I will comment, this is slow,"
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 109,
+        "start": 337.4,
+        "end": 341.4,
+        "text": " I will get attention from people, I will get some difficulty level,"
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 110,
+        "start": 341.4,
+        "end": 345.4,
+        "text": " and I will keep understanding, this is the guarantee."
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 111,
+        "start": 345.4,
+        "end": 347.4,
+        "text": " You guys follow me all day."
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 112,
+        "start": 347.4,
+        "end": 353.4,
+        "text": " Now, I will write aske learn, aske learn,"
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 113,
+        "start": 353.4,
+        "end": 356.4,
+        "text": " I want to show you, that the import aske learn,"
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 114,
+        "start": 356.4,
+        "end": 361.4,
+        "text": " will work here, you guys see, I will do an import aske learn,"
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 115,
+        "start": 361.4,
+        "end": 362.4,
+        "text": " it will work, no, no, it will work, okay,"
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 116,
+        "start": 362.4,
+        "end": 364.4,
+        "text": " so I will exit it."
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 117,
+        "start": 364.4,
+        "end": 368.4,
+        "text": " Now, this is the thing, which we are able to see here,"
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 118,
+        "start": 368.4,
+        "end": 371.4,
+        "text": " this is RAPL, REPL, RAPL means,"
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 119,
+        "start": 371.4,
+        "end": 375.4,
+        "text": " read, evaluate, print loop, okay."
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 120,
+        "start": 375.4,
+        "end": 378.4,
+        "text": " We will not use it, we will write proper programs,"
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 121,
+        "start": 378.4,
+        "end": 381.4,
+        "text": " and we will execute Python scripts,"
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 122,
+        "start": 381.4,
+        "end": 385.4,
+        "text": " and I will use RAPL, you can use it without RAPL,"
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 123,
+        "start": 385.4,
+        "end": 388.4,
+        "text": " absolutely, it is possible, but I am using RAPL,"
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 124,
+        "start": 388.4,
+        "end": 390.4,
+        "text": " because RAPL is very convenient, okay,"
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 125,
+        "start": 390.4,
+        "end": 393.4,
+        "text": " so I will make a main.py file,"
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 126,
+        "start": 393.4,
+        "end": 396.4,
+        "text": " and I will take this output,"
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 127,
+        "start": 396.4,
+        "end": 399.4,
+        "text": " and drag it here,"
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 128,
+        "start": 399.4,
+        "end": 402.4,
+        "text": " so I will get the output, you guys will also get the video,"
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 129,
+        "start": 402.4,
+        "end": 405.4,
+        "text": " which is going to be super convenient for you,"
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 130,
+        "start": 405.4,
+        "end": 407.4,
+        "text": " so I will write in main.py,"
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 131,
+        "start": 407.4,
+        "end": 409.4,
+        "text": " I will write in main.py,"
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 132,
+        "start": 409.4,
+        "end": 411.4,
+        "text": " import pandas,"
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 133,
+        "start": 411.4,
+        "end": 413.4,
+        "text": " and what is the best thing about RAPL,"
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 134,
+        "start": 413.4,
+        "end": 415.4,
+        "text": " like I will do it,"
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 135,
+        "start": 415.4,
+        "end": 417.4,
+        "text": " it will detect pandas,"
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 136,
+        "start": 417.4,
+        "end": 419.4,
+        "text": " so you do not have to confuse,"
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 137,
+        "start": 419.4,
+        "end": 423.4,
+        "text": " because RAPL has started to install for your convenience,"
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 138,
+        "start": 423.4,
+        "end": 427.4,
+        "text": " RAPL wants you to do programming,"
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 139,
+        "start": 427.4,
+        "end": 430.4,
+        "text": " but you need concepts,"
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 140,
+        "start": 430.4,
+        "end": 433.4,
+        "text": " if you will come here, you will get the error,"
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 141,
+        "start": 433.4,
+        "end": 435.4,
+        "text": " but you can see in RAPL,"
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 142,
+        "start": 435.4,
+        "end": 437.4,
+        "text": " it has started to install pandas automatically,"
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 143,
+        "start": 437.4,
+        "end": 439.4,
+        "text": " because RAPL knows that,"
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 144,
+        "start": 439.4,
+        "end": 441.4,
+        "text": " I want to use pandas in import,"
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 145,
+        "start": 441.4,
+        "end": 445.4,
+        "text": " so I want to install it in Wynaut automatically,"
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 146,
+        "start": 445.4,
+        "end": 447.4,
+        "text": " which is very good,"
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 147,
+        "start": 447.4,
+        "end": 451.4,
+        "text": " I have installed it in Python,"
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 148,
+        "start": 451.4,
+        "end": 453.4,
+        "text": " I will write here,"
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 149,
+        "start": 453.4,
+        "end": 455.4,
+        "text": " I will write in a way,"
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 150,
+        "start": 455.4,
+        "end": 457.4,
+        "text": " and I will run it,"
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 151,
+        "start": 457.4,
+        "end": 459.4,
+        "text": " because pandas are getting installed,"
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 152,
+        "start": 459.4,
+        "end": 461.4,
+        "text": " I am getting it,"
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 153,
+        "start": 461.4,
+        "end": 465.4,
+        "text": " I have written in text,"
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 154,
+        "start": 465.4,
+        "end": 467.4,
+        "text": " that module is good,"
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 155,
+        "start": 467.4,
+        "end": 469.4,
+        "text": " because someone has written it,"
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 156,
+        "start": 469.4,
+        "end": 471.4,
+        "text": " you can get it in your program,"
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 157,
+        "start": 471.4,
+        "end": 473.4,
+        "text": " and I will tell you about it,"
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 158,
+        "start": 473.4,
+        "end": 475.4,
+        "text": " built-in modules and external modules,"
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 159,
+        "start": 475.4,
+        "end": 477.4,
+        "text": " are available in both modules,"
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 160,
+        "start": 477.4,
+        "end": 479.4,
+        "text": " which are available in Python,"
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 161,
+        "start": 479.4,
+        "end": 481.4,
+        "text": " programming language,"
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 162,
+        "start": 481.4,
+        "end": 483.4,
+        "text": " so let's write here,"
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 163,
+        "start": 483.4,
+        "end": 485.4,
+        "text": " which modules are available in Python,"
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 164,
+        "start": 485.4,
+        "end": 487.4,
+        "text": " which modules are available in Python,"
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 165,
+        "start": 487.4,
+        "end": 489.4,
+        "text": " which modules are available in the store,"
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 166,
+        "start": 489.4,
+        "end": 491.4,
+        "text": " you can see that,"
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 167,
+        "start": 491.4,
+        "end": 493.4,
+        "text": " the hashlip is a module,"
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 168,
+        "start": 493.4,
+        "end": 495.4,
+        "text": " let's use it,"
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 169,
+        "start": 495.4,
+        "end": 497.4,
+        "text": " let's look at import hashlip,"
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 170,
+        "start": 497.4,
+        "end": 499.4,
+        "text": " and let's see,"
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 171,
+        "start": 499.4,
+        "end": 501.4,
+        "text": " when I will do import hashlip,"
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 172,
+        "start": 501.4,
+        "end": 503.4,
+        "text": " what will be installed,"
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 173,
+        "start": 503.4,
+        "end": 505.4,
+        "text": " I have done it,"
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 174,
+        "start": 505.4,
+        "end": 507.4,
+        "text": " I am doing it,"
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 175,
+        "start": 507.4,
+        "end": 509.4,
+        "text": " you can see that it is not installed,"
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 176,
+        "start": 509.4,
+        "end": 511.4,
+        "text": " it is simple,"
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 177,
+        "start": 511.4,
+        "end": 513.4,
+        "text": " but on the other hand,"
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 178,
+        "start": 513.4,
+        "end": 515.4,
+        "text": " if I write in import tensor flow,"
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 179,
+        "start": 515.4,
+        "end": 519.4,
+        "text": " you see, it has started installing tenser flow,"
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 180,
+        "start": 519.4,
+        "end": 521.4,
+        "text": " because tenser flow is not built-in module,"
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 181,
+        "start": 521.4,
+        "end": 523.4,
+        "text": " it is an external module,"
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 182,
+        "start": 523.4,
+        "end": 525.4,
+        "text": " which is downloaded from the internet,"
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 183,
+        "start": 525.4,
+        "end": 527.4,
+        "text": " and it is getting used to it,"
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 184,
+        "start": 527.4,
+        "end": 529.4,
+        "text": " so external modules are not built-in,"
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 185,
+        "start": 529.4,
+        "end": 531.4,
+        "text": " like you have to get it,"
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 186,
+        "start": 531.4,
+        "end": 533.4,
+        "text": " you have to get it in your home,"
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 187,
+        "start": 533.4,
+        "end": 535.4,
+        "text": " you have to get it in your home,"
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 188,
+        "start": 535.4,
+        "end": 537.4,
+        "text": " but you don't have to get it in your home,"
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 189,
+        "start": 537.4,
+        "end": 539.4,
+        "text": " it is built-in module,"
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 190,
+        "start": 539.4,
+        "end": 541.4,
+        "text": " and it is built-in module,"
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 191,
+        "start": 541.4,
+        "end": 543.4,
+        "text": " it is good,"
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 192,
+        "start": 543.4,
+        "end": 545.4,
+        "text": " I have used it from the command,"
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 193,
+        "start": 545.4,
+        "end": 547.4,
+        "text": " I have told you,"
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 194,
+        "start": 547.4,
+        "end": 549.4,
+        "text": " you can use it from the command,"
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 195,
+        "start": 549.4,
+        "end": 551.4,
+        "text": " and you can copy it,"
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 196,
+        "start": 551.4,
+        "end": 553.4,
+        "text": " you copy it from the command,"
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 197,
+        "start": 553.4,
+        "end": 555.4,
+        "text": " and paste it,"
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 198,
+        "start": 555.4,
+        "end": 557.4,
+        "text": " and you can run it,"
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 199,
+        "start": 557.4,
+        "end": 559.4,
+        "text": " what is in the command,"
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 200,
+        "start": 559.4,
+        "end": 561.4,
+        "text": " there is a module,"
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 201,
+        "start": 561.4,
+        "end": 563.4,
+        "text": " which has a read csp function,"
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 202,
+        "start": 563.4,
+        "end": 565.4,
+        "text": " it is a file like cspxl,"
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 203,
+        "start": 565.4,
+        "end": 567.4,
+        "text": " you can read it,"
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 204,
+        "start": 567.4,
+        "end": 569.4,
+        "text": " but don't read it,"
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 205,
+        "start": 569.4,
+        "end": 571.4,
+        "text": " I am telling you how to do it,"
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 206,
+        "start": 571.4,
+        "end": 573.4,
+        "text": " I will read it in detail in the next time,"
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 207,
+        "start": 573.4,
+        "end": 575.4,
+        "text": " so take attention,"
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 208,
+        "start": 575.4,
+        "end": 577.4,
+        "text": " you can read it,"
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 209,
+        "start": 577.4,
+        "end": 579.4,
+        "text": " many people ask me which python tutorial"
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 210,
+        "start": 579.4,
+        "end": 581.4,
+        "text": " should follow,"
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 211,
+        "start": 581.4,
+        "end": 583.4,
+        "text": " always follow latest videos,"
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 212,
+        "start": 583.4,
+        "end": 585.4,
+        "text": " and if you are watching this video,"
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 213,
+        "start": 585.4,
+        "end": 587.4,
+        "text": " follow it,"
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 214,
+        "start": 587.4,
+        "end": 589.4,
+        "text": " and many people ask me which version to use python,"
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 215,
+        "start": 589.4,
+        "end": 591.4,
+        "text": " so let me tell you,"
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 216,
+        "start": 591.4,
+        "end": 593.4,
+        "text": " the latest version,"
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 217,
+        "start": 593.4,
+        "end": 595.4,
+        "text": " you can use it,"
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 218,
+        "start": 595.4,
+        "end": 597.4,
+        "text": " and if you are on a replicate,"
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 219,
+        "start": 597.4,
+        "end": 599.4,
+        "text": " you don't need to take the attention,"
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 220,
+        "start": 599.4,
+        "end": 601.4,
+        "text": " you can use python 3.7,"
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 221,
+        "start": 601.4,
+        "end": 603.4,
+        "text": " 3.11,"
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 222,
+        "start": 603.4,
+        "end": 605.4,
+        "text": " 3.8,"
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 223,
+        "start": 605.4,
+        "end": 607.4,
+        "text": " you will not be able to do it,"
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 224,
+        "start": 607.4,
+        "end": 609.4,
+        "text": " but if python 4 is available,"
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 225,
+        "start": 609.4,
+        "end": 611.4,
+        "text": " then it can be a major upgrade,"
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 226,
+        "start": 611.4,
+        "end": 613.4,
+        "text": " it can be a guarantee,"
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 227,
+        "start": 613.4,
+        "end": 615.4,
+        "text": " it can be the same in python 4,"
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 228,
+        "start": 615.4,
+        "end": 617.4,
+        "text": " so it will be a good idea to watch this too,"
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 229,
+        "start": 617.4,
+        "end": 619.4,
+        "text": " but don't take the attention,"
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 230,
+        "start": 619.4,
+        "end": 621.4,
+        "text": " you need to use it,"
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 231,
+        "start": 621.4,
+        "end": 623.4,
+        "text": " you can use it,"
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 232,
+        "start": 623.4,
+        "end": 625.4,
+        "text": " I am watching the tutorial of python 3.11,"
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 233,
+        "start": 625.4,
+        "end": 627.4,
+        "text": " you can use it,"
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 234,
+        "start": 627.4,
+        "end": 629.4,
+        "text": " you can watch it,"
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 235,
+        "start": 629.4,
+        "end": 631.4,
+        "text": " it is the same in basic,"
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 236,
+        "start": 631.4,
+        "end": 633.4,
+        "text": " the way we take this terminal,"
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 237,
+        "start": 633.4,
+        "end": 635.4,
+        "text": " it is in the wrap plate,"
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 238,
+        "start": 635.4,
+        "end": 637.4,
+        "text": " if you go to the shelf,"
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 239,
+        "start": 637.4,
+        "end": 641.4,
+        "text": " you will see that python 3.8.12 is installed,"
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 240,
+        "start": 641.4,
+        "end": 643.4,
+        "text": " if I write here,"
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 241,
+        "start": 643.4,
+        "end": 645.4,
+        "text": " print hello,"
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 242,
+        "start": 645.4,
+        "end": 647.4,
+        "text": " it is not w,"
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 243,
+        "start": 647.4,
+        "end": 649.4,
+        "text": " I am spelling hello,"
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 244,
+        "start": 649.4,
+        "end": 651.4,
+        "text": " I will enter,"
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 245,
+        "start": 651.4,
+        "end": 653.4,
+        "text": " you will see hello is written here,"
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 246,
+        "start": 653.4,
+        "end": 655.4,
+        "text": " this terminal is available here,"
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 247,
+        "start": 655.4,
+        "end": 657.4,
+        "text": " the idea of python 3.11 is built in browser,"
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 248,
+        "start": 657.4,
+        "end": 659.4,
+        "text": " it is easy to do,"
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 249,
+        "start": 659.4,
+        "end": 661.4,
+        "text": " I will also come here,"
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 250,
+        "start": 661.4,
+        "end": 663.4,
+        "text": " I will see you in the bottom,"
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 251,
+        "start": 663.4,
+        "end": 665.4,
+        "text": " you will see the video in the video,"
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 252,
+        "start": 665.4,
+        "end": 667.4,
+        "text": " and then I will write the video in the text tutorial,"
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 253,
+        "start": 667.4,
+        "end": 669.4,
+        "text": " you will see the video in the text tutorial,"
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 254,
+        "start": 669.4,
+        "end": 671.4,
+        "text": " I have written it in a few minutes,"
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 255,
+        "start": 671.4,
+        "end": 673.4,
+        "text": " don't skip it,"
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 256,
+        "start": 673.4,
+        "end": 675.4,
+        "text": " it is a very good learning experience,"
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 257,
+        "start": 675.4,
+        "end": 677.4,
+        "text": " the first tutorial of python 5.11"
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 258,
+        "start": 677.4,
+        "end": 681.4,
+        "text": " is to cross the video in 3.11"
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 259,
+        "start": 681.4,
+        "end": 683.4,
+        "text": " in 3.11"
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 260,
+        "start": 683.4,
+        "end": 685.4,
+        "text": " it is a very trending video,"
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 261,
+        "start": 685.4,
+        "end": 687.4,
+        "text": " you can click on the playlist,"
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 262,
+        "start": 687.4,
+        "end": 689.4,
+        "text": " click on the playlist,"
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 263,
+        "start": 689.4,
+        "end": 691.4,
+        "text": " click on the book,"
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 264,
+        "start": 691.4,
+        "end": 693.4,
+        "text": " and save the playlist,"
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 265,
+        "start": 693.4,
+        "end": 695.4,
+        "text": " you will enjoy it,"
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 266,
+        "start": 695.4,
+        "end": 697.4,
+        "text": " python has a lot of programming language,"
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 267,
+        "start": 697.4,
+        "end": 699.4,
+        "text": " he uses youtube,"
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 268,
+        "start": 699.4,
+        "end": 701.4,
+        "text": " he also uses python on instagram,"
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 269,
+        "start": 701.4,
+        "end": 703.4,
+        "text": " he uses facebook,"
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 270,
+        "start": 703.4,
+        "end": 705.4,
+        "text": " he uses python on facebook,"
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 271,
+        "start": 705.4,
+        "end": 707.4,
+        "text": " he does not use it,"
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 272,
+        "start": 707.4,
+        "end": 709.4,
+        "text": " python uses python on facebook,"
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 273,
+        "start": 709.4,
+        "end": 711.4,
+        "text": " python uses python on facebook,"
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 274,
+        "start": 711.4,
+        "end": 713.4,
+        "text": " he uses python on facebook,"
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 275,
+        "start": 713.4,
+        "end": 715.4,
+        "text": " we are clearly explaining why we are programming,"
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 276,
+        "start": 715.4,
+        "end": 717.4,
+        "text": " because we are humans,"
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 277,
+        "start": 717.4,
+        "end": 719.4,
+        "text": " we like to do things,"
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 278,
+        "start": 719.4,
+        "end": 721.4,
+        "text": " and we like to do computer computer,"
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 279,
+        "start": 721.4,
+        "end": 723.4,
+        "text": " we want to do computer,"
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 280,
+        "start": 723.4,
+        "end": 725.4,
+        "text": " which is good,"
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 281,
+        "start": 725.4,
+        "end": 727.4,
+        "text": " and we like to do things,"
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 282,
+        "start": 727.4,
+        "end": 729.4,
+        "text": " we are doing it in our daily life,"
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 283,
+        "start": 729.4,
+        "end": 731.4,
+        "text": " so we are using python programming language,"
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 284,
+        "start": 731.4,
+        "end": 733.4,
+        "text": " because it is very easy,"
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 285,
+        "start": 733.4,
+        "end": 735.4,
+        "text": " I will definitely get it in day 4,"
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 286,
+        "start": 735.4,
+        "end": 739.4,
+        "text": " thank you so much for watching this video,"
+    },
+    {
+        "audio Number": "3",
+        "audio Name": "Modules and Pip  Python Tutorial",
+        "id": 287,
+        "start": 739.4,
+        "end": 741.4,
+        "text": " and I will see you next time,"
+    }
+]

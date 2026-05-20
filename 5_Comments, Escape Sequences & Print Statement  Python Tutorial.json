@@ -1,0 +1,2706 @@
+[
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 0,
+        "start": 0.0,
+        "end": 2.88,
+        "text": " Welcome to the second half of your 200 days of code"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 1,
+        "start": 2.88,
+        "end": 6.42,
+        "text": " In today's video, we will see comments, escape sequence characters"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 2,
+        "start": 6.42,
+        "end": 8.58,
+        "text": " and print statement from a little bit"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 3,
+        "start": 8.58,
+        "end": 12.08,
+        "text": " Whenever we are coding, we want to write in Python programming language"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 4,
+        "start": 12.08,
+        "end": 13.32,
+        "text": " in any language"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 5,
+        "start": 13.32,
+        "end": 16.52,
+        "text": " and we don't want to leave any text in that program"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 6,
+        "start": 16.52,
+        "end": 18.1,
+        "text": " whatever we write in our program,"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 7,
+        "start": 18.1,
+        "end": 19.740000000000002,
+        "text": " we execute Python interpreter"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 8,
+        "start": 19.740000000000002,
+        "end": 20.900000000000002,
+        "text": " but whenever we want,"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 9,
+        "start": 20.900000000000002,
+        "end": 22.900000000000002,
+        "text": " we write some lines in our program"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 10,
+        "start": 22.900000000000002,
+        "end": 23.900000000000002,
+        "text": " which we don't execute"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 11,
+        "start": 23.900000000000002,
+        "end": 26.060000000000002,
+        "text": " For example, if I write a program"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 12,
+        "start": 26.060000000000002,
+        "end": 27.82,
+        "text": " then it can be said that after 6 months"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 13,
+        "start": 27.82,
+        "end": 29.82,
+        "text": " I will forget what is happening in this program"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 14,
+        "start": 29.82,
+        "end": 31.82,
+        "text": " For me, writing in my program"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 15,
+        "start": 31.82,
+        "end": 33.82,
+        "text": " will be a little bit difficult"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 16,
+        "start": 33.82,
+        "end": 35.82,
+        "text": " I want to add some lines like this"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 17,
+        "start": 35.82,
+        "end": 37.82,
+        "text": " Because in future, Harry told me"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 18,
+        "start": 37.82,
+        "end": 39.82,
+        "text": " what kind of program he wrote"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 19,
+        "start": 39.82,
+        "end": 41.82,
+        "text": " or if I am working with a friend"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 20,
+        "start": 41.82,
+        "end": 43.82,
+        "text": " with a friend with a friend with a friend with a friend"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 21,
+        "start": 43.82,
+        "end": 45.82,
+        "text": " or if I am working with a friend with a friend with a friend with a friend"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 22,
+        "start": 45.82,
+        "end": 47.82,
+        "text": " then both of them will have to tell me"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 23,
+        "start": 47.82,
+        "end": 49.82,
+        "text": " what I am doing in this program"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 24,
+        "start": 49.82,
+        "end": 51.82,
+        "text": " and how I am working"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 25,
+        "start": 51.82,
+        "end": 53.82,
+        "text": " I will use it in this way"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 26,
+        "start": 53.82,
+        "end": 55.82,
+        "text": " and let's get started"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 27,
+        "start": 55.82,
+        "end": 57.82,
+        "text": " in this video"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 28,
+        "start": 57.82,
+        "end": 59.82,
+        "text": " let's go to computer screen"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 29,
+        "start": 59.82,
+        "end": 61.82,
+        "text": " and let's get started"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 30,
+        "start": 69.82,
+        "end": 71.82,
+        "text": " So what I will do"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 31,
+        "start": 71.82,
+        "end": 73.82,
+        "text": " is that"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 32,
+        "start": 73.82,
+        "end": 75.82,
+        "text": " I am going to open my main.py"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 33,
+        "start": 75.82,
+        "end": 77.82,
+        "text": " I am going to open my main.py"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 34,
+        "start": 77.82,
+        "end": 79.82,
+        "text": " and I will open my main.py"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 35,
+        "start": 79.82,
+        "end": 81.82,
+        "text": " and here"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 36,
+        "start": 81.82,
+        "end": 83.82,
+        "text": " my main.py"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 37,
+        "start": 83.82,
+        "end": 85.82,
+        "text": " will open it"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 38,
+        "start": 85.82,
+        "end": 87.82,
+        "text": " and I will show you"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 39,
+        "start": 87.82,
+        "end": 89.82,
+        "text": " So if I write a friend"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 40,
+        "start": 89.82,
+        "end": 91.82,
+        "text": " I am a good boy"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 41,
+        "start": 91.82,
+        "end": 93.82,
+        "text": " then there is no doubt that I am a good boy"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 42,
+        "start": 93.82,
+        "end": 95.82,
+        "text": " so I will be a good boy"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 43,
+        "start": 95.82,
+        "end": 97.82,
+        "text": " In fact, in the statement"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 44,
+        "start": 97.82,
+        "end": 99.82,
+        "text": " in double quotes"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 45,
+        "start": 99.82,
+        "end": 101.82,
+        "text": " you will see the same thing"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 46,
+        "start": 101.82,
+        "end": 103.82,
+        "text": " and I will see the same good boy"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 47,
+        "start": 103.82,
+        "end": 105.82,
+        "text": " and you will see"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 48,
+        "start": 105.82,
+        "end": 107.82,
+        "text": " if I write a good boy"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 49,
+        "start": 107.82,
+        "end": 109.82,
+        "text": " and I will enter"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 50,
+        "start": 109.82,
+        "end": 111.82,
+        "text": " and this"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 51,
+        "start": 111.82,
+        "end": 113.82,
+        "text": " viewer"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 52,
+        "start": 113.82,
+        "end": 115.82,
+        "text": " is also a good boy"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 53,
+        "start": 115.82,
+        "end": 117.82,
+        "text": " slash girl"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 54,
+        "start": 117.82,
+        "end": 119.82,
+        "text": " so if I do this"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 55,
+        "start": 119.82,
+        "end": 121.82,
+        "text": " then what is the red line"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 56,
+        "start": 121.82,
+        "end": 123.82,
+        "text": " that is the sign"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 57,
+        "start": 123.82,
+        "end": 125.82,
+        "text": " how it is"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 58,
+        "start": 125.82,
+        "end": 127.82,
+        "text": " I will tell you"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 59,
+        "start": 127.82,
+        "end": 129.82,
+        "text": " what is the name of this"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 60,
+        "start": 129.82,
+        "end": 131.82,
+        "text": " you know what"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 61,
+        "start": 131.82,
+        "end": 133.82,
+        "text": " you wrote a print"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 62,
+        "start": 133.82,
+        "end": 135.82,
+        "text": " but you did not like"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 63,
+        "start": 135.82,
+        "end": 137.82,
+        "text": " I did not like it"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 64,
+        "start": 137.82,
+        "end": 139.82,
+        "text": " so I said"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 65,
+        "start": 139.82,
+        "end": 141.82,
+        "text": " what should I do"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 66,
+        "start": 141.82,
+        "end": 143.82,
+        "text": " I need a new line"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 67,
+        "start": 143.82,
+        "end": 145.82,
+        "text": " Python says"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 68,
+        "start": 145.82,
+        "end": 147.82,
+        "text": " you should have a new line"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 69,
+        "start": 147.82,
+        "end": 149.82,
+        "text": " so you should do"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 70,
+        "start": 149.82,
+        "end": 151.82,
+        "text": " escape sequence"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 71,
+        "start": 151.82,
+        "end": 153.82,
+        "text": " you have to write backslash"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 72,
+        "start": 153.82,
+        "end": 155.82,
+        "text": " and this"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 73,
+        "start": 155.82,
+        "end": 157.82,
+        "text": " I will not kill you"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 74,
+        "start": 157.82,
+        "end": 159.82,
+        "text": " just write backslash"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 75,
+        "start": 159.82,
+        "end": 161.82,
+        "text": " Python will take care of it"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 76,
+        "start": 161.82,
+        "end": 163.82,
+        "text": " so you have to write backslash"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 77,
+        "start": 163.82,
+        "end": 165.82,
+        "text": " and you will see"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 78,
+        "start": 165.82,
+        "end": 167.82,
+        "text": " you will see"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 79,
+        "start": 167.82,
+        "end": 169.82,
+        "text": " I am a good boy"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 80,
+        "start": 169.82,
+        "end": 171.82,
+        "text": " and this viewer is also a good boy"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 81,
+        "start": 171.82,
+        "end": 173.82,
+        "text": " slash girl"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 82,
+        "start": 173.82,
+        "end": 175.82,
+        "text": " so what was the"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 83,
+        "start": 175.82,
+        "end": 177.82,
+        "text": " backslash"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 84,
+        "start": 177.82,
+        "end": 179.82,
+        "text": " this is the escape sequence"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 85,
+        "start": 179.82,
+        "end": 181.82,
+        "text": " and I will tell you"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 86,
+        "start": 181.82,
+        "end": 183.82,
+        "text": " what are the other"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 87,
+        "start": 183.82,
+        "end": 185.82,
+        "text": " and what are the other"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 88,
+        "start": 185.82,
+        "end": 187.01999999999998,
+        "text": " other"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 89,
+        "start": 187.01999999999998,
+        "end": 189.82,
+        "text": " but I need to tell you"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 90,
+        "start": 189.82,
+        "end": 191.82,
+        "text": " I know I am doing this on code"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 91,
+        "start": 191.82,
+        "end": 193.82,
+        "text": " I am making your code on code"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 92,
+        "start": 193.82,
+        "end": 195.82,
+        "text": " I am making your code on code"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 93,
+        "start": 195.82,
+        "end": 197.82,
+        "text": " I am making your code on code"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 94,
+        "start": 197.82,
+        "end": 199.82,
+        "text": " I am making your code on code"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 95,
+        "start": 199.82,
+        "end": 201.82,
+        "text": " I want to tell you"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 96,
+        "start": 201.82,
+        "end": 203.82,
+        "text": " that the code on code"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 97,
+        "start": 203.82,
+        "end": 205.82,
+        "text": " is going to make a new design"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 98,
+        "start": 205.82,
+        "end": 207.82,
+        "text": " and I will take it"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 99,
+        "start": 207.82,
+        "end": 209.82,
+        "text": " and I will comment"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 100,
+        "start": 209.82,
+        "end": 211.82,
+        "text": " why you need to change the design"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 101,
+        "start": 211.82,
+        "end": 213.82,
+        "text": " I want to write it"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 102,
+        "start": 213.82,
+        "end": 215.82,
+        "text": " Hey"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 103,
+        "start": 215.82,
+        "end": 217.82,
+        "text": " Harry"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 104,
+        "start": 217.82,
+        "end": 219.82,
+        "text": " don't remove this line"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 105,
+        "start": 219.82,
+        "end": 221.82,
+        "text": " I want to tell you"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 106,
+        "start": 221.82,
+        "end": 223.82,
+        "text": " that Harry is doing this"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 107,
+        "start": 223.82,
+        "end": 225.82,
+        "text": " I am doing this"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 108,
+        "start": 225.82,
+        "end": 227.82,
+        "text": " I want to keep this in code"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 109,
+        "start": 227.82,
+        "end": 229.82,
+        "text": " but you guys are watching"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 110,
+        "start": 229.82,
+        "end": 231.82,
+        "text": " Python is already"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 111,
+        "start": 231.82,
+        "end": 233.82,
+        "text": " I am telling you"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 112,
+        "start": 233.82,
+        "end": 235.82,
+        "text": " where is the invalid syntax"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 113,
+        "start": 235.82,
+        "end": 237.82,
+        "text": " I understand it"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 114,
+        "start": 237.82,
+        "end": 239.82,
+        "text": " I understand it"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 115,
+        "start": 239.82,
+        "end": 241.82,
+        "text": " but Harry please don't remove this line"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 116,
+        "start": 241.82,
+        "end": 243.82,
+        "text": " I didn't like it"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 117,
+        "start": 243.82,
+        "end": 245.82,
+        "text": " so we will run it"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 118,
+        "start": 245.82,
+        "end": 247.82,
+        "text": " so we will see"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 119,
+        "start": 247.82,
+        "end": 249.82,
+        "text": " you guys will know"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 120,
+        "start": 249.82,
+        "end": 251.82,
+        "text": " but I want to keep this line"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 121,
+        "start": 251.82,
+        "end": 253.82,
+        "text": " please"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 122,
+        "start": 253.82,
+        "end": 255.82,
+        "text": " okay"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 123,
+        "start": 255.82,
+        "end": 257.82,
+        "text": " don't keep it"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 124,
+        "start": 257.82,
+        "end": 259.82,
+        "text": " I want to tell you"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 125,
+        "start": 259.82,
+        "end": 261.82,
+        "text": " Python says"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 126,
+        "start": 261.82,
+        "end": 263.82,
+        "text": " you can keep any text"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 127,
+        "start": 263.82,
+        "end": 265.82,
+        "text": " you can keep it"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 128,
+        "start": 265.82,
+        "end": 267.82,
+        "text": " Python is so good"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 129,
+        "start": 267.82,
+        "end": 269.82,
+        "text": " Python says"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 130,
+        "start": 269.82,
+        "end": 271.82,
+        "text": " yes I want"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 131,
+        "start": 271.82,
+        "end": 273.82,
+        "text": " Python says"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 132,
+        "start": 273.82,
+        "end": 275.82,
+        "text": " you will write this"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 133,
+        "start": 275.82,
+        "end": 277.82,
+        "text": " and this will be a comment"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 134,
+        "start": 277.82,
+        "end": 279.82,
+        "text": " okay what will be this?"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 135,
+        "start": 279.82,
+        "end": 281.82,
+        "text": " and if you have marked any line"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 136,
+        "start": 281.82,
+        "end": 283.82,
+        "text": " then you will be able to"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 137,
+        "start": 283.82,
+        "end": 285.82,
+        "text": " replicate the syntax"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 138,
+        "start": 285.82,
+        "end": 287.82,
+        "text": " you will write in any ID"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 139,
+        "start": 287.82,
+        "end": 289.82,
+        "text": " in this case"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 140,
+        "start": 289.82,
+        "end": 291.82,
+        "text": " the comment is shown"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 141,
+        "start": 291.82,
+        "end": 293.82,
+        "text": " and here"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 142,
+        "start": 293.82,
+        "end": 295.82,
+        "text": " this syntax is going on"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 143,
+        "start": 295.82,
+        "end": 297.82,
+        "text": " I have printed it in yellow"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 144,
+        "start": 297.82,
+        "end": 299.82,
+        "text": " and there is a string"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 145,
+        "start": 299.82,
+        "end": 301.82,
+        "text": " and there are brackets"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 146,
+        "start": 301.82,
+        "end": 303.82,
+        "text": " and here"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 147,
+        "start": 303.82,
+        "end": 305.82,
+        "text": " you can see the syntax"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 148,
+        "start": 305.82,
+        "end": 307.82,
+        "text": " which is"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 149,
+        "start": 307.82,
+        "end": 309.82,
+        "text": " you can also use"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 150,
+        "start": 309.82,
+        "end": 311.82,
+        "text": " Harry please don't remove this line"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 151,
+        "start": 311.82,
+        "end": 313.82,
+        "text": " let's do it"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 152,
+        "start": 313.82,
+        "end": 315.82,
+        "text": " and now"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 153,
+        "start": 315.82,
+        "end": 317.82,
+        "text": " our program is"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 154,
+        "start": 317.82,
+        "end": 319.82,
+        "text": " I can write a text in my program"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 155,
+        "start": 319.82,
+        "end": 321.82,
+        "text": " I can add information"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 156,
+        "start": 321.82,
+        "end": 323.82,
+        "text": " like I want to mark"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 157,
+        "start": 323.82,
+        "end": 325.82,
+        "text": " Harry is the author of this program"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 158,
+        "start": 325.82,
+        "end": 327.82,
+        "text": " and I want to mark"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 159,
+        "start": 327.82,
+        "end": 329.82,
+        "text": " this word"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 160,
+        "start": 329.82,
+        "end": 331.82,
+        "text": " this code is 100 days of code"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 161,
+        "start": 331.82,
+        "end": 333.82,
+        "text": " okay"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 162,
+        "start": 333.82,
+        "end": 335.82,
+        "text": " I want to write this in my program"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 163,
+        "start": 335.82,
+        "end": 337.82,
+        "text": " so I can write it"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 164,
+        "start": 337.82,
+        "end": 339.82,
+        "text": " and I will tell you one line"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 165,
+        "start": 339.82,
+        "end": 341.82,
+        "text": " okay what is the line"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 166,
+        "start": 341.82,
+        "end": 343.82,
+        "text": " because I have told you"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 167,
+        "start": 343.82,
+        "end": 345.82,
+        "text": " you can select multiple lines"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 168,
+        "start": 345.82,
+        "end": 347.82,
+        "text": " and control"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 169,
+        "start": 347.82,
+        "end": 349.82,
+        "text": " or if you are in the map"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 170,
+        "start": 349.82,
+        "end": 351.82,
+        "text": " press the power slash"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 171,
+        "start": 351.82,
+        "end": 353.82,
+        "text": " you can comment any code"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 172,
+        "start": 353.82,
+        "end": 355.82,
+        "text": " so I will comment all the lines"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 173,
+        "start": 355.82,
+        "end": 357.82,
+        "text": " quickly"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 174,
+        "start": 357.82,
+        "end": 359.82,
+        "text": " so don't say"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 175,
+        "start": 359.82,
+        "end": 361.82,
+        "text": " you can use control plus"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 176,
+        "start": 361.82,
+        "end": 363.82,
+        "text": " forward slash"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 177,
+        "start": 363.82,
+        "end": 365.82,
+        "text": " so control plus"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 178,
+        "start": 365.82,
+        "end": 367.82,
+        "text": " forward slash"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 179,
+        "start": 367.82,
+        "end": 369.82,
+        "text": " you can use this"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 180,
+        "start": 369.82,
+        "end": 371.82,
+        "text": " you can use"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 181,
+        "start": 371.82,
+        "end": 373.82,
+        "text": " a line"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 182,
+        "start": 373.82,
+        "end": 375.82,
+        "text": " and you can also use a line"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 183,
+        "start": 375.82,
+        "end": 377.82,
+        "text": " so I was telling you"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 184,
+        "start": 377.82,
+        "end": 379.82,
+        "text": " that these lines"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 185,
+        "start": 379.82,
+        "end": 381.82,
+        "text": " you can mark"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 186,
+        "start": 381.82,
+        "end": 383.82,
+        "text": " as comments"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 187,
+        "start": 383.82,
+        "end": 385.82,
+        "text": " so you can also comment"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 188,
+        "start": 385.82,
+        "end": 387.82,
+        "text": " so it is a big thing"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 189,
+        "start": 387.82,
+        "end": 389.82,
+        "text": " that a comment is a part of"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 190,
+        "start": 389.82,
+        "end": 391.82,
+        "text": " coding file that the programmer"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 191,
+        "start": 391.82,
+        "end": 393.82,
+        "text": " does not want to execute"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 192,
+        "start": 393.82,
+        "end": 395.82,
+        "text": " rather the programmer uses it to"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 193,
+        "start": 395.82,
+        "end": 397.82,
+        "text": " either explain a block of code"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 194,
+        "start": 397.82,
+        "end": 399.82,
+        "text": " or avoid the execution of a specific part of code while testing"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 195,
+        "start": 399.82,
+        "end": 401.82,
+        "text": " so this is the point"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 196,
+        "start": 401.82,
+        "end": 403.82,
+        "text": " that I write a comment"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 197,
+        "start": 403.82,
+        "end": 405.82,
+        "text": " I write a code"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 198,
+        "start": 405.82,
+        "end": 407.82,
+        "text": " okay"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 199,
+        "start": 407.82,
+        "end": 409.82,
+        "text": " I want to write this"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 200,
+        "start": 409.82,
+        "end": 411.82,
+        "text": " print hello"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 201,
+        "start": 411.82,
+        "end": 413.82,
+        "text": " what? okay"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 202,
+        "start": 413.82,
+        "end": 415.82,
+        "text": " I will show you"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 203,
+        "start": 415.82,
+        "end": 417.82,
+        "text": " how to write a program"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 204,
+        "start": 417.82,
+        "end": 419.82,
+        "text": " and this is the point"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 205,
+        "start": 419.82,
+        "end": 421.82,
+        "text": " this is a big thing"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 206,
+        "start": 421.82,
+        "end": 423.82,
+        "text": " I am not writing it"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 207,
+        "start": 423.82,
+        "end": 425.82,
+        "text": " I will say"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 208,
+        "start": 425.82,
+        "end": 427.82,
+        "text": " I will slash the control"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 209,
+        "start": 427.82,
+        "end": 429.82,
+        "text": " and now I can use this code"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 210,
+        "start": 429.82,
+        "end": 431.82,
+        "text": " I believe that my boss"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 211,
+        "start": 431.82,
+        "end": 433.82,
+        "text": " is saying"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 212,
+        "start": 433.82,
+        "end": 435.82,
+        "text": " what is going on?"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 213,
+        "start": 435.82,
+        "end": 437.82,
+        "text": " I can do this again"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 214,
+        "start": 437.82,
+        "end": 439.82,
+        "text": " and it will come"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 215,
+        "start": 439.82,
+        "end": 441.82,
+        "text": " okay"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 216,
+        "start": 441.82,
+        "end": 443.82,
+        "text": " comment"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 217,
+        "start": 443.82,
+        "end": 445.82,
+        "text": " okay"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 218,
+        "start": 445.82,
+        "end": 447.82,
+        "text": " I have taken this"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 219,
+        "start": 447.82,
+        "end": 449.82,
+        "text": " you have given an example"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 220,
+        "start": 449.82,
+        "end": 451.82,
+        "text": " you will need to write a code"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 221,
+        "start": 451.82,
+        "end": 453.82,
+        "text": " copy"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 222,
+        "start": 453.82,
+        "end": 455.82,
+        "text": " paste"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 223,
+        "start": 455.82,
+        "end": 457.82,
+        "text": " paste"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 224,
+        "start": 457.82,
+        "end": 459.82,
+        "text": " run"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 225,
+        "start": 459.82,
+        "end": 461.82,
+        "text": " you will see"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 226,
+        "start": 461.82,
+        "end": 463.82,
+        "text": " this is a single line comment"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 227,
+        "start": 463.82,
+        "end": 465.82,
+        "text": " you can write a line"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 228,
+        "start": 465.82,
+        "end": 467.82,
+        "text": " if you write"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 229,
+        "start": 467.82,
+        "end": 469.82,
+        "text": " I am doing this"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 230,
+        "start": 469.82,
+        "end": 471.82,
+        "text": " I will do this"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 231,
+        "start": 471.82,
+        "end": 473.82,
+        "text": " I have written a print"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 232,
+        "start": 473.82,
+        "end": 475.82,
+        "text": " and what can I do"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 233,
+        "start": 475.82,
+        "end": 477.82,
+        "text": " I have given this"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 234,
+        "start": 477.82,
+        "end": 479.82,
+        "text": " I should write a book"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 235,
+        "start": 479.82,
+        "end": 481.82,
+        "text": " I write a print"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 236,
+        "start": 481.82,
+        "end": 483.82,
+        "text": " and then I write a hello word"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 237,
+        "start": 483.82,
+        "end": 485.82,
+        "text": " and then I write a comment"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 238,
+        "start": 485.82,
+        "end": 487.82,
+        "text": " I want to write it"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 239,
+        "start": 487.82,
+        "end": 489.82,
+        "text": " okay"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 240,
+        "start": 489.82,
+        "end": 491.82,
+        "text": " my code is executed"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 241,
+        "start": 491.82,
+        "end": 493.82,
+        "text": " I will write a pound symbol"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 242,
+        "start": 493.82,
+        "end": 495.82,
+        "text": " okay"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 243,
+        "start": 495.82,
+        "end": 497.82,
+        "text": " I will ignore it"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 244,
+        "start": 497.82,
+        "end": 499.82,
+        "text": " so I will write a Python interpreter"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 245,
+        "start": 499.82,
+        "end": 501.82,
+        "text": " and then I will ignore it"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 246,
+        "start": 501.82,
+        "end": 503.82,
+        "text": " what happens if it is not"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 247,
+        "start": 503.82,
+        "end": 505.82,
+        "text": " obviously it happens"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 248,
+        "start": 505.82,
+        "end": 507.82,
+        "text": " you will know"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 249,
+        "start": 507.82,
+        "end": 509.82,
+        "text": " what is going on?"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 250,
+        "start": 509.82,
+        "end": 511.82,
+        "text": " what is printing hello word"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 251,
+        "start": 511.82,
+        "end": 513.8199999999999,
+        "text": " print hello word"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 252,
+        "start": 513.8199999999999,
+        "end": 515.8199999999999,
+        "text": " but it will go"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 253,
+        "start": 515.8199999999999,
+        "end": 517.8199999999999,
+        "text": " you have given an idea"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 254,
+        "start": 517.8199999999999,
+        "end": 519.8199999999999,
+        "text": " okay"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 255,
+        "start": 519.8199999999999,
+        "end": 521.8199999999999,
+        "text": " you can see"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 256,
+        "start": 521.8199999999999,
+        "end": 523.8199999999999,
+        "text": " I will write a pound symbol"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 257,
+        "start": 523.8199999999999,
+        "end": 525.8199999999999,
+        "text": " and then I will do it"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 258,
+        "start": 525.8199999999999,
+        "end": 527.8199999999999,
+        "text": " so it will come"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 259,
+        "start": 527.82,
+        "end": 529.82,
+        "text": " you can see"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 260,
+        "start": 529.82,
+        "end": 531.82,
+        "text": " I can do this"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 261,
+        "start": 531.82,
+        "end": 533.82,
+        "text": " I will tell you the code comment"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 262,
+        "start": 533.82,
+        "end": 535.82,
+        "text": " I already told you"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 263,
+        "start": 535.82,
+        "end": 537.82,
+        "text": " but I want to tell you"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 264,
+        "start": 537.82,
+        "end": 539.82,
+        "text": " how will you write"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 265,
+        "start": 539.82,
+        "end": 541.82,
+        "text": " I will tell you"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 266,
+        "start": 541.82,
+        "end": 543.82,
+        "text": " I told you"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 267,
+        "start": 543.82,
+        "end": 545.82,
+        "text": " I will take this example"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 268,
+        "start": 545.82,
+        "end": 547.82,
+        "text": " I will comment"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 269,
+        "start": 547.82,
+        "end": 549.82,
+        "text": " I will comment"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 270,
+        "start": 549.82,
+        "end": 551.82,
+        "text": " I have two ways"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 271,
+        "start": 551.82,
+        "end": 553.82,
+        "text": " I am living in modern world"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 272,
+        "start": 553.82,
+        "end": 555.82,
+        "text": " I have IDE"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 273,
+        "start": 555.82,
+        "end": 558.82,
+        "text": " I have modern"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 274,
+        "start": 558.82,
+        "end": 559.82,
+        "text": " I will select"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 275,
+        "start": 559.82,
+        "end": 561.82,
+        "text": " Control forward"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 276,
+        "start": 561.82,
+        "end": 563.82,
+        "text": " I will select the short cut"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 277,
+        "start": 563.82,
+        "end": 565.82,
+        "text": " I will select the modern"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 278,
+        "start": 565.82,
+        "end": 567.82,
+        "text": " IDE"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 279,
+        "start": 567.82,
+        "end": 569.82,
+        "text": " I will select the size"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 280,
+        "start": 569.82,
+        "end": 571.82,
+        "text": " but I don't know what to do"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 281,
+        "start": 571.82,
+        "end": 574.22,
+        "text": " I will write an"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 282,
+        "start": 574.22,
+        "end": 577.4200000000001,
+        "text": " triple single"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 283,
+        "start": 577.4200000000001,
+        "end": 579.4200000000001,
+        "text": " I will stop"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 284,
+        "start": 579.4200000000001,
+        "end": 581.4200000000001,
+        "text": " by the way"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 285,
+        "start": 581.4200000000001,
+        "end": 583.4200000000001,
+        "text": " you can see the short cut"
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 286,
+        "start": 583.42,
+        "end": 593.42,
+        "text": " If you are learning the short cut of VS Code, you can search for the short cut of VS Code."
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 287,
+        "start": 593.42,
+        "end": 597.42,
+        "text": " I will also focus on the video of VS Code."
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 288,
+        "start": 597.42,
+        "end": 601.42,
+        "text": " I will also include some things in the triple single code."
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 289,
+        "start": 601.42,
+        "end": 611.42,
+        "text": " I have also included the same type of multi line command."
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 290,
+        "start": 611.42,
+        "end": 619.42,
+        "text": " I will also include the triple single code."
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 291,
+        "start": 619.42,
+        "end": 629.42,
+        "text": " I will also include the triple single code."
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 292,
+        "start": 629.42,
+        "end": 639.42,
+        "text": " I will also include the triple single code."
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 293,
+        "start": 639.42,
+        "end": 649.42,
+        "text": " I will also include the triple single code."
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 294,
+        "start": 649.42,
+        "end": 657.42,
+        "text": " I will also include the triple single code."
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 295,
+        "start": 657.42,
+        "end": 667.42,
+        "text": " I will also include the triple single code."
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 296,
+        "start": 667.42,
+        "end": 677.42,
+        "text": " I will also include the triple single code."
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 297,
+        "start": 677.42,
+        "end": 687.42,
+        "text": " I will also include the triple single code."
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 298,
+        "start": 687.42,
+        "end": 697.42,
+        "text": " I will also include the triple single code."
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 299,
+        "start": 697.42,
+        "end": 707.42,
+        "text": " I will also include the triple single code."
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 300,
+        "start": 707.42,
+        "end": 717.42,
+        "text": " I will also include the triple single code."
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 301,
+        "start": 717.42,
+        "end": 739.42,
+        "text": " I will also include the triple single code."
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 302,
+        "start": 739.42,
+        "end": 749.42,
+        "text": " I will also include the triple single code."
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 303,
+        "start": 749.42,
+        "end": 759.42,
+        "text": " I will also include the triple single code."
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 304,
+        "start": 759.42,
+        "end": 769.42,
+        "text": " I will also include the triple single code."
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 305,
+        "start": 769.42,
+        "end": 779.42,
+        "text": " I will also include the triple single code."
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 306,
+        "start": 779.42,
+        "end": 789.42,
+        "text": " I will also include the triple single code."
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 307,
+        "start": 789.42,
+        "end": 799.42,
+        "text": " I will also include the triple single code."
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 308,
+        "start": 799.42,
+        "end": 809.42,
+        "text": " I will also include the triple single code."
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 309,
+        "start": 809.42,
+        "end": 819.42,
+        "text": " I will also include the triple single code."
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 310,
+        "start": 819.42,
+        "end": 829.42,
+        "text": " I will also include the triple single code."
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 311,
+        "start": 829.42,
+        "end": 839.42,
+        "text": " I will also include the triple single code."
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 312,
+        "start": 839.42,
+        "end": 849.42,
+        "text": " I will also include the triple single code."
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 313,
+        "start": 849.42,
+        "end": 859.42,
+        "text": " I will also include the triple single code."
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 314,
+        "start": 859.42,
+        "end": 879.42,
+        "text": " I will also include the triple single code."
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 315,
+        "start": 879.42,
+        "end": 889.42,
+        "text": " I will also include the triple single code."
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 316,
+        "start": 889.42,
+        "end": 899.42,
+        "text": " I will also include the triple single code."
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 317,
+        "start": 899.42,
+        "end": 909.42,
+        "text": " I will also include the triple single code."
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 318,
+        "start": 909.42,
+        "end": 919.42,
+        "text": " I will also include the triple single code."
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 319,
+        "start": 919.42,
+        "end": 929.42,
+        "text": " I will also include the triple single code."
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 320,
+        "start": 929.42,
+        "end": 939.42,
+        "text": " I will also include the triple single code."
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 321,
+        "start": 939.42,
+        "end": 949.42,
+        "text": " I will also include the triple single code."
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 322,
+        "start": 949.42,
+        "end": 959.42,
+        "text": " I will also include the triple single code."
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 323,
+        "start": 959.42,
+        "end": 969.42,
+        "text": " I will also include the triple single code."
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 324,
+        "start": 969.42,
+        "end": 979.42,
+        "text": " I will also include the triple single code."
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 325,
+        "start": 979.42,
+        "end": 989.42,
+        "text": " I will also include the triple single code."
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 326,
+        "start": 989.42,
+        "end": 999.42,
+        "text": " I will also include the triple single code."
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 327,
+        "start": 999.42,
+        "end": 1009.42,
+        "text": " I will also include the triple single code."
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 328,
+        "start": 1009.42,
+        "end": 1019.42,
+        "text": " I will also include the triple single code."
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 329,
+        "start": 1019.42,
+        "end": 1029.42,
+        "text": " I will also include the triple single code."
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 330,
+        "start": 1029.42,
+        "end": 1039.42,
+        "text": " I will also include the triple single code."
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 331,
+        "start": 1039.42,
+        "end": 1049.42,
+        "text": " I will also include the triple single code."
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 332,
+        "start": 1049.42,
+        "end": 1059.42,
+        "text": " I will also include the triple single code."
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 333,
+        "start": 1059.42,
+        "end": 1069.42,
+        "text": " I will also include the triple single code."
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 334,
+        "start": 1069.42,
+        "end": 1079.42,
+        "text": " I will also include the triple single code."
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 335,
+        "start": 1079.42,
+        "end": 1089.42,
+        "text": " I will also include the triple single code."
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 336,
+        "start": 1089.42,
+        "end": 1099.42,
+        "text": " I will also include the triple single code."
+    },
+    {
+        "audio Number": "5",
+        "audio Name": "Comments, Escape Sequences & Print Statement  Python Tutorial",
+        "id": 337,
+        "start": 1099.42,
+        "end": 1109.42,
+        "text": " I will also include the triple single code."
+    }
+]
